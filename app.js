@@ -353,6 +353,82 @@ function getGradeInfo(percent) {
   return { grade: "Needs Review", title: "Time for Focused Revision" };
 }
 
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function formatPlainSegment(text) {
+  const html = escapeHtml(text);
+  // Format inline *emphasis* only on word boundaries so tokens like A* or O(N*M) stay literal
+  return html.replace(
+    /(^|[\s(])\*([^\s*][^*]*?[^\s*]|[^\s*])\*(?=$|[\s.,;:!?)]|$)/g,
+    "$1<em>$2</em>"
+  );
+}
+
+function formatRichTextToHtml(rawText) {
+  if (rawText === null || rawText === undefined) return "";
+  const input = String(rawText);
+  const tokenRegex = /(\$\$[^$\n]+\$\$|\$(?!\s)([^$\n]*?\S|\S)\$|`([^`\n]+)`)/g;
+  let result = "";
+  let lastIndex = 0;
+  let match;
+
+  while ((match = tokenRegex.exec(input)) !== null) {
+    if (match.index > lastIndex) {
+      result += formatPlainSegment(input.slice(lastIndex, match.index));
+    }
+
+    const token = match[0];
+    if (token.startsWith("`")) {
+      result += `<code class="inline-code">${escapeHtml(match[3])}</code>`;
+    } else {
+      const isDisplay = token.startsWith("$$");
+      const tex = isDisplay ? token.slice(2, -2).trim() : token.slice(1, -1);
+      if (window.katex && typeof window.katex.renderToString === "function") {
+        try {
+          result += window.katex.renderToString(tex, {
+            displayMode: isDisplay,
+            throwOnError: false,
+            strict: false
+          });
+        } catch {
+          result += `<code class="math-fallback">${escapeHtml(tex)}</code>`;
+        }
+      } else {
+        result += `<code class="math-fallback">${escapeHtml(tex)}</code>`;
+      }
+    }
+
+    lastIndex = tokenRegex.lastIndex;
+  }
+
+  if (lastIndex < input.length) {
+    result += formatPlainSegment(input.slice(lastIndex));
+  }
+
+  return result;
+}
+
+window.__onKatexReady = function () {
+  if (!quizPanel.classList.contains("hidden")) {
+    renderActiveQuestion();
+  }
+  if (!resultPanel.classList.contains("hidden")) {
+    if (!mistakeList.classList.contains("hidden")) {
+      renderMistakesReview();
+    }
+    if (!correctList.classList.contains("hidden")) {
+      renderCorrectReview();
+    }
+  }
+};
+
 // -------------------------------------------------------------
 // STORAGE & SETTINGS MANAGEMENT
 // -------------------------------------------------------------
@@ -577,7 +653,10 @@ function renderSubjectHub() {
       const matchTitle = (subject.title || "").toLowerCase().includes(query);
       const matchDesc = (subject.description || "").toLowerCase().includes(query);
       const matchCat = (subject.category || "").toLowerCase().includes(query);
-      return matchTitle || matchDesc || matchCat;
+      const matchTopics =
+        Array.isArray(subject.topics) &&
+        subject.topics.some((t) => (t.name || "").toLowerCase().includes(query));
+      return matchTitle || matchDesc || matchCat || matchTopics;
     }
     return true;
   });
@@ -618,13 +697,13 @@ function renderSubjectHub() {
     card.innerHTML = `
       <div class="subject-card-head">
         <span class="subject-card-icon">${renderIconHtml(subject.iconClass || subject.icon)}</span>
-        <span class="subject-category-badge">${subject.category || "General"}</span>
+        <span class="subject-category-badge">${escapeHtml(subject.category || "General")}</span>
       </div>
-      <h2>${subject.title}</h2>
-      <p class="subject-card-desc">${subject.description || "Interactive quiz module."}</p>
+      <h2>${escapeHtml(subject.title)}</h2>
+      <p class="subject-card-desc">${escapeHtml(subject.description || "Interactive quiz module.")}</p>
       <div class="subject-card-stats">
         <span class="stat-badge"><i class="fa-solid fa-list-ol"></i> ${qCount} Questions</span>
-        <span class="stat-badge"><i class="fa-solid fa-folder-tree"></i> ${topicCount} ${subject.topicType || "Topic"}s</span>
+        <span class="stat-badge"><i class="fa-solid fa-folder-tree"></i> ${topicCount} ${escapeHtml(subject.topicType || "Topic")}s</span>
         ${
           typeof bestScore === "number"
             ? `<span class="stat-badge stat-badge-best"><i class="fa-solid fa-award"></i> Best: ${bestScore}%</span>`
@@ -812,11 +891,16 @@ function buildDisplayQuestion(question, shuffleOptions = true) {
     ? question.correctAnswers
     : [question.answerIndex !== undefined ? question.answerIndex : 0];
 
+  const hasRationales =
+    Array.isArray(question.optionRationales) &&
+    question.optionRationales.length === question.options.length;
+
   if (!shuffleOptions || isTrueFalse) {
     return {
       ...question,
       isMultiple,
       displayOptions: [...question.options],
+      displayOptionRationales: hasRationales ? [...question.optionRationales] : null,
       answerDisplayIndex: question.answerIndex !== undefined ? question.answerIndex : 0,
       displayCorrectAnswers: rawAnswers
     };
@@ -825,6 +909,9 @@ function buildDisplayQuestion(question, shuffleOptions = true) {
   const indices = question.options.map((_, i) => i);
   const shuffledIndices = shuffle(indices);
   const displayOptions = shuffledIndices.map((i) => question.options[i]);
+  const displayOptionRationales = hasRationales
+    ? shuffledIndices.map((i) => question.optionRationales[i])
+    : null;
   const answerDisplayIndex = shuffledIndices.indexOf(
     question.answerIndex !== undefined ? question.answerIndex : 0
   );
@@ -837,6 +924,7 @@ function buildDisplayQuestion(question, shuffleOptions = true) {
     ...question,
     isMultiple,
     displayOptions,
+    displayOptionRationales,
     answerDisplayIndex: answerDisplayIndex !== -1 ? answerDisplayIndex : 0,
     displayCorrectAnswers: displayCorrectAnswers.length > 0 ? displayCorrectAnswers : [0]
   };
@@ -1001,7 +1089,10 @@ function renderActiveQuestion() {
   const correctIndices = current.displayCorrectAnswers || [current.answerDisplayIndex];
 
   progressLabel.textContent = `Question ${appState.currentIndex + 1} of ${total}`;
-  metaLabel.textContent = current.topicName || `Topic ${current.topicId || ""}`;
+  const metaParts = [current.topicName || `Topic ${current.topicId || ""}`];
+  if (current.subtopic) metaParts.push(current.subtopic);
+  if (current.difficulty) metaParts.push(current.difficulty);
+  metaLabel.textContent = metaParts.join(" • ");
   currentTopicTag.textContent = current.topicName || "Question";
 
   if (questionTypeTag) {
@@ -1030,7 +1121,7 @@ function renderActiveQuestion() {
     flagQuestionBtn.innerHTML = `<i id="flagIcon" class="fa-regular fa-bookmark"></i> <span id="flagLabel">Bookmark</span>`;
   }
 
-  questionText.textContent = current.question;
+  questionText.innerHTML = formatRichTextToHtml(current.question);
 
   optionList.innerHTML = "";
   optionList.setAttribute("role", isMultiple ? "group" : "radiogroup");
@@ -1065,7 +1156,7 @@ function renderActiveQuestion() {
 
     const label = document.createElement("span");
     label.className = "option-text";
-    label.textContent = optText;
+    label.innerHTML = formatRichTextToHtml(optText);
 
     btn.appendChild(badge);
     btn.appendChild(indicator);
@@ -1105,8 +1196,20 @@ function renderActiveQuestion() {
       : `<i class="fa-solid fa-circle-xmark text-danger"></i> ${isMultiple ? "Not quite right" : "Incorrect"}`;
 
     const correctAnswersText = correctIndices.map((i) => `(${LETTERS[i]}) ${options[i]}`).join(", ");
-    instantFeedbackExplanation.textContent =
-      current.explanation || `The correct answer is ${correctAnswersText}.`;
+    let explanationHtml = formatRichTextToHtml(
+      current.explanation || `The correct answer is ${correctAnswersText}.`
+    );
+    if (
+      !isCorrect &&
+      !isMultiple &&
+      typeof selected === "number" &&
+      Array.isArray(current.displayOptionRationales) &&
+      current.displayOptionRationales[selected] &&
+      current.displayOptionRationales[selected] !== current.explanation
+    ) {
+      explanationHtml += `<span class="feedback-distractor-note"><strong>Why (${LETTERS[selected] || selected + 1}) is incorrect:</strong> ${formatRichTextToHtml(current.displayOptionRationales[selected])}</span>`;
+    }
+    instantFeedbackExplanation.innerHTML = explanationHtml;
     instantFeedbackBox.classList.remove("hidden");
   } else {
     instantFeedbackBox.classList.add("hidden");
@@ -1375,7 +1478,7 @@ function renderResultsUI(isNewBest, prevBest) {
     const row = document.createElement("div");
     row.className = "topic-breakdown-row";
     row.innerHTML = `
-      <span class="topic-breakdown-name" title="${topicName}">${topicName}</span>
+      <span class="topic-breakdown-name" title="${escapeHtml(topicName)}">${escapeHtml(topicName)}</span>
       <div class="topic-breakdown-bar-track">
         <div class="topic-breakdown-bar-fill" style="width: ${pct}%"></div>
       </div>
@@ -1397,6 +1500,85 @@ function renderResultsUI(isNewBest, prevBest) {
   correctList.innerHTML = "";
 }
 
+function createReviewCard(item, isMistake) {
+  const card = document.createElement("article");
+  card.className = isMistake ? "review-card mistake" : "review-card correct";
+
+  const q = item.question;
+  const options = Array.isArray(q.displayOptions) && q.displayOptions.length > 0
+    ? q.displayOptions
+    : (Array.isArray(q.options) ? q.options : []);
+
+  let correctIndices = [];
+  if (Array.isArray(q.displayCorrectAnswers) && q.displayCorrectAnswers.length > 0) {
+    correctIndices = q.displayCorrectAnswers.filter((idx) => typeof idx === "number" && !isNaN(idx) && idx >= 0 && idx < options.length);
+  }
+  if (correctIndices.length === 0) {
+    if (typeof q.answerDisplayIndex === "number" && !isNaN(q.answerDisplayIndex) && q.answerDisplayIndex >= 0 && q.answerDisplayIndex < options.length) {
+      correctIndices = [q.answerDisplayIndex];
+    } else if (typeof q.answerIndex === "number" && !isNaN(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < options.length) {
+      correctIndices = [q.answerIndex];
+    } else {
+      correctIndices = [0];
+    }
+  }
+
+  const isMultiple = Boolean(q.isMultiple || q.msq || correctIndices.length > 1);
+  const userIndices = Array.isArray(item.selected)
+    ? item.selected.filter((idx) => typeof idx === "number" && idx >= 0 && idx < options.length)
+    : (typeof item.selected === "number" && item.selected >= 0 && item.selected < options.length ? [item.selected] : []);
+
+  const yourAns = userIndices.length === 0
+    ? "<span class='muted'>Not answered</span>"
+    : userIndices
+        .map((uIdx) => `<strong>(${LETTERS[uIdx] || uIdx + 1})</strong> ${formatRichTextToHtml(options[uIdx] || "")}`)
+        .join(" <span class='muted'>•</span> ");
+
+  const correctAns = correctIndices
+    .map((cIdx) => `<strong>(${LETTERS[cIdx] || cIdx + 1})</strong> ${formatRichTextToHtml(options[cIdx] || "")}`)
+    .join(" <span class='muted'>•</span> ");
+
+  let explanationHtml = q.explanation
+    ? formatRichTextToHtml(q.explanation)
+    : `The correct answer is ${correctAns}.`;
+
+  if (
+    isMistake &&
+    !isMultiple &&
+    userIndices.length === 1 &&
+    Array.isArray(q.displayOptionRationales) &&
+    q.displayOptionRationales[userIndices[0]] &&
+    q.displayOptionRationales[userIndices[0]] !== q.explanation
+  ) {
+    const uIdx = userIndices[0];
+    explanationHtml += `<span class="feedback-distractor-note"><strong>Why (${LETTERS[uIdx] || uIdx + 1}) is incorrect:</strong> ${formatRichTextToHtml(q.displayOptionRationales[uIdx])}</span>`;
+  }
+
+  const answerRowsHtml = isMistake
+    ? `<p class="review-answer-row"><strong>Your Answer:</strong> ${yourAns}</p>
+       <p class="review-answer-row text-ok"><strong>Correct Answer:</strong> ${correctAns}</p>`
+    : `<p class="review-answer-row text-ok"><strong>Your Correct Answer:</strong> ${correctAns}</p>`;
+
+  card.innerHTML = `
+    <div class="review-card-head">
+      <div class="question-tags-group">
+        <span><i class="fa-solid fa-bookmark"></i> ${escapeHtml(q.topicName || "Topic")}</span>
+        <span class="review-type-chip ${isMultiple ? "msq" : "scq"}">
+          <i class="fa-solid ${isMultiple ? "fa-list-check" : "fa-circle-dot"}"></i> ${isMultiple ? "Multiple Select" : "Single Choice"}
+        </span>
+      </div>
+      <span>ID: ${escapeHtml(q.id || "Q")}</span>
+    </div>
+    <h3 class="review-question">${formatRichTextToHtml(q.question)}</h3>
+    ${answerRowsHtml}
+    <div class="review-explanation">
+      <strong><i class="fa-solid fa-lightbulb"></i> Explanation:</strong> ${explanationHtml}
+    </div>
+  `;
+
+  return card;
+}
+
 function renderMistakesReview() {
   correctList.classList.add("hidden");
   if (!appState.result || appState.result.mistakes.length === 0) {
@@ -1407,62 +1589,7 @@ function renderMistakesReview() {
 
   mistakeList.innerHTML = "";
   appState.result.mistakes.forEach((item) => {
-    const card = document.createElement("article");
-    card.className = "review-card mistake";
-
-    const q = item.question;
-    const options = Array.isArray(q.displayOptions) && q.displayOptions.length > 0
-      ? q.displayOptions
-      : (Array.isArray(q.options) ? q.options : []);
-
-    let correctIndices = [];
-    if (Array.isArray(q.displayCorrectAnswers) && q.displayCorrectAnswers.length > 0) {
-      correctIndices = q.displayCorrectAnswers.filter((idx) => typeof idx === "number" && !isNaN(idx) && idx >= 0 && idx < options.length);
-    }
-    if (correctIndices.length === 0) {
-      if (typeof q.answerDisplayIndex === "number" && !isNaN(q.answerDisplayIndex) && q.answerDisplayIndex >= 0 && q.answerDisplayIndex < options.length) {
-        correctIndices = [q.answerDisplayIndex];
-      } else if (typeof q.answerIndex === "number" && !isNaN(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < options.length) {
-        correctIndices = [q.answerIndex];
-      } else {
-        correctIndices = [0];
-      }
-    }
-
-    const isMultiple = Boolean(q.isMultiple || q.msq || correctIndices.length > 1);
-    const userIndices = Array.isArray(item.selected)
-      ? item.selected.filter((idx) => typeof idx === "number" && idx >= 0 && idx < options.length)
-      : (typeof item.selected === "number" && item.selected >= 0 && item.selected < options.length ? [item.selected] : []);
-
-    const yourAns = userIndices.length === 0
-      ? "<span class='muted'>Not answered</span>"
-      : userIndices
-          .map((uIdx) => `<strong>(${LETTERS[uIdx] || uIdx + 1})</strong> ${options[uIdx] || ""}`)
-          .join(" <span class='muted'>•</span> ");
-
-    const correctAns = correctIndices
-      .map((cIdx) => `<strong>(${LETTERS[cIdx] || cIdx + 1})</strong> ${options[cIdx] || ""}`)
-      .join(" <span class='muted'>•</span> ");
-
-    card.innerHTML = `
-      <div class="review-card-head">
-        <div class="question-tags-group">
-          <span><i class="fa-solid fa-bookmark"></i> ${q.topicName || "Topic"}</span>
-          <span class="review-type-chip ${isMultiple ? "msq" : "scq"}">
-            <i class="fa-solid ${isMultiple ? "fa-list-check" : "fa-circle-dot"}"></i> ${isMultiple ? "Multiple Select" : "Single Choice"}
-          </span>
-        </div>
-        <span>ID: ${q.id || "Q"}</span>
-      </div>
-      <h3 class="review-question">${q.question}</h3>
-      <p class="review-answer-row"><strong>Your Answer:</strong> ${yourAns}</p>
-      <p class="review-answer-row text-ok"><strong>Correct Answer:</strong> ${correctAns}</p>
-      <div class="review-explanation">
-        <strong><i class="fa-solid fa-lightbulb"></i> Explanation:</strong> ${q.explanation || `The correct answer is ${correctAns}.`}
-      </div>
-    `;
-
-    mistakeList.appendChild(card);
+    mistakeList.appendChild(createReviewCard(item, true));
   });
 
   mistakeList.classList.remove("hidden");
@@ -1478,55 +1605,7 @@ function renderCorrectReview() {
 
   correctList.innerHTML = "";
   appState.result.correctAnswers.forEach((item) => {
-    const card = document.createElement("article");
-    card.className = "review-card correct";
-
-    const q = item.question;
-    const options = Array.isArray(q.displayOptions) && q.displayOptions.length > 0
-      ? q.displayOptions
-      : (Array.isArray(q.options) ? q.options : []);
-
-    let correctIndices = [];
-    if (Array.isArray(q.displayCorrectAnswers) && q.displayCorrectAnswers.length > 0) {
-      correctIndices = q.displayCorrectAnswers.filter((idx) => typeof idx === "number" && !isNaN(idx) && idx >= 0 && idx < options.length);
-    }
-    if (correctIndices.length === 0) {
-      if (typeof q.answerDisplayIndex === "number" && !isNaN(q.answerDisplayIndex) && q.answerDisplayIndex >= 0 && q.answerDisplayIndex < options.length) {
-        correctIndices = [q.answerDisplayIndex];
-      } else if (typeof q.answerIndex === "number" && !isNaN(q.answerIndex) && q.answerIndex >= 0 && q.answerIndex < options.length) {
-        correctIndices = [q.answerIndex];
-      } else {
-        correctIndices = [0];
-      }
-    }
-
-    const isMultiple = Boolean(q.isMultiple || q.msq || correctIndices.length > 1);
-    const userIndices = Array.isArray(item.selected)
-      ? item.selected.filter((idx) => typeof idx === "number" && idx >= 0 && idx < options.length)
-      : (typeof item.selected === "number" && item.selected >= 0 && item.selected < options.length ? [item.selected] : []);
-
-    const correctAns = correctIndices
-      .map((cIdx) => `<strong>(${LETTERS[cIdx] || cIdx + 1})</strong> ${options[cIdx] || ""}`)
-      .join(" <span class='muted'>•</span> ");
-
-    card.innerHTML = `
-      <div class="review-card-head">
-        <div class="question-tags-group">
-          <span><i class="fa-solid fa-bookmark"></i> ${q.topicName || "Topic"}</span>
-          <span class="review-type-chip ${isMultiple ? "msq" : "scq"}">
-            <i class="fa-solid ${isMultiple ? "fa-list-check" : "fa-circle-dot"}"></i> ${isMultiple ? "Multiple Select" : "Single Choice"}
-          </span>
-        </div>
-        <span>ID: ${q.id || "Q"}</span>
-      </div>
-      <h3 class="review-question">${q.question}</h3>
-      <p class="review-answer-row text-ok"><strong>Your Correct Answer:</strong> ${correctAns}</p>
-      <div class="review-explanation">
-        <strong><i class="fa-solid fa-lightbulb"></i> Explanation:</strong> ${q.explanation || `The correct answer is ${correctAns}.`}
-      </div>
-    `;
-
-    correctList.appendChild(card);
+    correctList.appendChild(createReviewCard(item, false));
   });
 
   correctList.classList.remove("hidden");

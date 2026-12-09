@@ -3,7 +3,7 @@ An interactive, multi-subject quiz platform featuring rich analytics, timed chal
 
 ---
 
-## 📚 Subject Catalog (420 Questions across 36 Modules)
+## 📚 Subject Catalog (580 Questions across 46 Modules)
 
 1. 🌲 **Forestry & Wildlife Ecology** (120 Questions • Weeks 1–12)
 2. 🌐 **Distributed Systems** (180 Questions • 16 Modules)
@@ -38,6 +38,13 @@ An interactive, multi-subject quiz platform featuring rich analytics, timed chal
    - **Week 10**: Smart Cities, Data Fusion & Connected Vehicles (V2X/VANET) (15 Qs)
    - **Week 11**: Smart Grid, Industrial IoT (IIoT) & Big Data (15 Qs)
    - **Week 12**: IoT Data Analytics, Smart Agriculture (AgriSens) & Healthcare (15 Qs)
+4. 🧠 **Artificial Intelligence** (100 Questions • Units 1–6)
+   - **Unit 1**: Introduction & Uninformed Search (18 Qs)
+   - **Unit 2**: Informed & Local Search (18 Qs)
+   - **Unit 3**: Adversarial Search & Game Playing (14 Qs)
+   - **Unit 4**: Constraint Satisfaction Problems (CSPs) (16 Qs)
+   - **Unit 5**: AI Planning, PDDL & GraphPlan (16 Qs)
+   - **Unit 6**: Probabilistic Reasoning (18 Qs)
 
 ---
 
@@ -64,7 +71,7 @@ npx serve .
 ├── index.html              # Main application shell and UI
 ├── styles.css              # Design system, themes (Light, Dark, AMOLED), and animations
 ├── app.js                  # Core quiz engine, timer, scoring, sound synthesizer, and UI logic
-├── questions-data.js       # Master question repository (420 questions across 3 subjects)
+├── questions-data.js       # Master question repository (580 questions across 4 subjects)
 ├── build-data.js           # Build script to compile questions-data.js
 ├── parsed_new_subjects.json# Structured JSON data for Distributed Systems & IoT
 ├── data/                   # Original course assignment PDF files

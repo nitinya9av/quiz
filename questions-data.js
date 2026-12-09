@@ -9209,6 +9209,3046 @@ window.QUIZ_SUBJECTS = {
         "explanation": "Activity monitoring on a smartphone relies on motion data, so the accelerometer values are logged."
       }
     ]
+  },
+  "artificial_intelligence": {
+    "id": "artificial_intelligence",
+    "title": "Artificial Intelligence",
+    "shortTitle": "Artificial Intelligence",
+    "category": "Computer Science & Engineering",
+    "icon": "fa-solid fa-brain",
+    "iconClass": "fa-solid fa-brain",
+    "badgeColor": "#c693d5",
+    "accentColor": "#8e44ad",
+    "description": "Comprehensive 6-unit Artificial Intelligence mastery bank (100 MCQs): Uninformed & Informed Search, Adversarial Search & Game Playing, Constraint Satisfaction Problems (CSPs), AI Planning (PDDL & GraphPlan), and Probabilistic Reasoning.",
+    "topicType": "Unit",
+    "topics": [
+      {
+        "id": 1,
+        "name": "Unit 1: Introduction & Uninformed Search"
+      },
+      {
+        "id": 2,
+        "name": "Unit 2: Informed & Local Search"
+      },
+      {
+        "id": 3,
+        "name": "Unit 3: Adversarial Search & Game Playing"
+      },
+      {
+        "id": 4,
+        "name": "Unit 4: Constraint Satisfaction Problems (CSPs)"
+      },
+      {
+        "id": 5,
+        "name": "Unit 5: AI Planning, PDDL & GraphPlan"
+      },
+      {
+        "id": 6,
+        "name": "Unit 6: Probabilistic Reasoning"
+      }
+    ],
+    "questions": [
+      {
+        "id": "AI_U1_Q1",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Historical Development of AI",
+        "difficulty": "Easy",
+        "number": 1,
+        "question": "Which 1956 event is widely recognized as the formal birthplace of Artificial Intelligence as an academic discipline?",
+        "options": [
+          "The Macy Conferences on Cybernetics",
+          "The Dartmouth Summer Research Project",
+          "The First International Joint Conference on AI (IJCAI)",
+          "The Bell Labs Information Theory Symposium"
+        ],
+        "optionRationales": [
+          "The Macy Conferences focused on cybernetics and systems theory rather than coining AI.",
+          "Organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon in 1956, the Dartmouth workshop formally coined the term 'Artificial Intelligence'.",
+          "IJCAI was first held in 1969, over a decade after AI was formally founded.",
+          "Bell Labs pioneered information theory under Shannon, not the founding of AI as a field."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon in 1956, the Dartmouth workshop formally coined the term 'Artificial Intelligence'."
+      },
+      {
+        "id": "AI_U1_Q2",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Turing Test",
+        "difficulty": "Medium",
+        "number": 2,
+        "question": "In the Total Turing Test, what two additional capabilities must an AI system possess beyond the standard Turing Test?",
+        "options": [
+          "Natural language processing and knowledge representation",
+          "Automated reasoning and machine learning",
+          "Computer vision and robotics",
+          "Speech synthesis and affective computing"
+        ],
+        "optionRationales": [
+          "NLP and knowledge representation are already required for the standard text-based Turing Test.",
+          "Automated reasoning and machine learning are core requirements of the standard Turing Test.",
+          "The Total Turing Test adds a video signal and physical hatch, requiring computer vision (to perceive objects) and robotics (to manipulate objects and move about).",
+          "Speech synthesis and affective computing are not the defining additions of the Total Turing Test."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "The Total Turing Test adds a video signal and physical hatch, requiring computer vision (to perceive objects) and robotics (to manipulate objects and move about)."
+      },
+      {
+        "id": "AI_U1_Q3",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Foundations of AI & Turing Test",
+        "difficulty": "Medium",
+        "number": 3,
+        "question": "John Searle's Chinese Room thought experiment was designed specifically to challenge which philosophical position in AI?",
+        "options": [
+          "Weak AI",
+          "Behaviorism in robotics",
+          "Connectionism",
+          "Strong AI"
+        ],
+        "optionRationales": [
+          "Weak AI only claims machines can act as if they are intelligent, which Searle does not dispute.",
+          "Searle's argument targets computational theories of mind, not robotic behaviorism.",
+          "Connectionism concerns neural network architectures rather than Searle's syntax-vs-semantics critique of symbol manipulation.",
+          "Strong AI claims that an appropriately programmed computer literally has a mind and understanding, which Searle argues syntax alone cannot produce."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Strong AI claims that an appropriately programmed computer literally has a mind and understanding, which Searle argues syntax alone cannot produce."
+      },
+      {
+        "id": "AI_U1_Q4",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Historical Development of AI",
+        "difficulty": "Medium",
+        "number": 4,
+        "question": "Which historical development directly precipitated the first major AI Winter in the early 1970s?",
+        "options": [
+          "Minsky and Papert's proof that single-layer perceptrons cannot compute XOR, combined with the Lighthill Report",
+          "The collapse of the Lisp machine market in the late 1980s",
+          "IBM Deep Blue's defeat of Garry Kasparov",
+          "The invention of the backpropagation algorithm"
+        ],
+        "optionRationales": [
+          "Minsky and Papert's 1969 book 'Perceptrons' and the 1973 Lighthill Report led to severe funding cuts in the US and UK, triggering the first AI Winter.",
+          "The Lisp machine market collapse caused the second AI Winter in the late 1980s, not the first.",
+          "Deep Blue defeated Kasparov in 1997, boosting rather than halting AI interest.",
+          "Backpropagation revitalized neural network research in the 1980s."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Minsky and Papert's 1969 book 'Perceptrons' and the 1973 Lighthill Report led to severe funding cuts in the US and UK, triggering the first AI Winter."
+      },
+      {
+        "id": "AI_U1_Q5",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "State vs. Node",
+        "difficulty": "Easy",
+        "number": 5,
+        "question": "In search algorithms, what is the fundamental distinction between a 'state' and a 'node'?",
+        "options": [
+          "A state always contains a pointer to its parent, whereas a node does not",
+          "A state is a representation of a physical configuration, whereas a node is a data structure containing a state, parent, action, and path cost",
+          "Multiple states can map to the same node, whereas a state can only belong to one node",
+          "States exist only in uninformed search, whereas nodes exist only in informed search"
+        ],
+        "optionRationales": [
+          "Parent pointers belong to nodes in the search tree, not to environment states.",
+          "A state describes a configuration of the world, while a node is a bookkeeping data structure in the search tree storing state, parent, action, and path cost.",
+          "The reverse is true: multiple search tree nodes can correspond to the same underlying state reached via different paths.",
+          "Both uninformed and informed search algorithms distinguish between states and nodes."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "A state describes a configuration of the world, while a node is a bookkeeping data structure in the search tree storing state, parent, action, and path cost."
+      },
+      {
+        "id": "AI_U1_Q6",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "State-space vs. Solution-space Search",
+        "difficulty": "Medium",
+        "number": 6,
+        "question": "How does 'solution-space search' differ from 'state-space search'?",
+        "options": [
+          "Solution-space search only works on trees, whereas state-space search requires cyclic graphs",
+          "Solution-space search guarantees optimality, whereas state-space search never does",
+          "Solution-space search evaluates complete candidate solutions (often via local search or evolutionary operators), whereas state-space search constructs a path of actions from an initial state to a goal state",
+          "Solution-space search does not require an objective or goal function"
+        ],
+        "optionRationales": [
+          "Both paradigms can operate on general search spaces; neither is restricted to trees.",
+          "Solution-space methods like hill climbing or genetic algorithms are typically incomplete and non-optimal.",
+          "Solution-space search explores complete configurations directly (where the path to them is irrelevant), whereas state-space search builds an action sequence from start to goal.",
+          "Solution-space search relies heavily on an objective or fitness function to evaluate candidate solutions."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Solution-space search explores complete configurations directly (where the path to them is irrelevant), whereas state-space search builds an action sequence from start to goal."
+      },
+      {
+        "id": "AI_U1_Q7",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Graph Search",
+        "difficulty": "Easy",
+        "number": 7,
+        "question": "In a graph-search version of an uninformed search algorithm, what is the primary purpose of maintaining an 'explored set' (closed list)?",
+        "options": [
+          "To sort the frontier in increasing order of heuristic value",
+          "To store only the optimal path from the start to the goal",
+          "To limit the maximum depth of the search tree to a fixed constant",
+          "To prevent redundant expansion of previously visited states and avoid infinite loops in cyclic state spaces"
+        ],
+        "optionRationales": [
+          "Sorting by heuristic value is done by the priority queue (frontier) in informed search, not the explored set.",
+          "The explored set tracks all expanded states, not just those on the final optimal path.",
+          "Depth limits are enforced by depth-limited search, not by an explored set.",
+          "Tracking already-expanded states prevents re-exploring redundant paths and breaks cycles in graph search."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Tracking already-expanded states prevents re-exploring redundant paths and breaks cycles in graph search."
+      },
+      {
+        "id": "AI_U1_Q8",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Problem Formulation",
+        "difficulty": "Easy",
+        "number": 8,
+        "question": "Which five components formally define a well-defined single-agent deterministic search problem?",
+        "options": [
+          "Initial state, actions, transition model, goal test, and path cost",
+          "Initial state, heuristic function, branching factor, closed list, and open list",
+          "Agents, sensors, actuators, percepts, and performance measure",
+          "Variables, domains, constraints, arc consistency, and backtracking"
+        ],
+        "optionRationales": [
+          "These five components completely specify a standard single-agent search problem.",
+          "Heuristics and open/closed lists belong to specific search algorithms, not the problem formulation itself.",
+          "PEAS describes an agent's task environment, not a formal search problem definition.",
+          "Variables, domains, and constraints define a Constraint Satisfaction Problem (CSP)."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "These five components completely specify a standard single-agent search problem."
+      },
+      {
+        "id": "AI_U1_Q9",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Evaluating Search Strategies",
+        "difficulty": "Easy",
+        "number": 9,
+        "question": "A search strategy is said to be 'complete' if and only if:",
+        "options": [
+          "It always finds the lowest-cost solution",
+          "It is guaranteed to find a solution whenever at least one solution exists",
+          "It explores every node in the entire state space before terminating",
+          "Its space complexity is polynomial in the depth of the solution"
+        ],
+        "optionRationales": [
+          "Finding the lowest-cost solution is the definition of optimality, not completeness.",
+          "Completeness guarantees finding a solution if one exists (and reporting failure if none exists in finite spaces).",
+          "A complete algorithm stops as soon as it finds a solution and does not need to explore the entire space.",
+          "Space complexity is a separate evaluation metric from completeness."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Completeness guarantees finding a solution if one exists (and reporting failure if none exists in finite spaces)."
+      },
+      {
+        "id": "AI_U1_Q10",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Breadth-First Search (BFS)",
+        "difficulty": "Medium",
+        "number": 10,
+        "question": "For a search tree with branching factor $b$ and shallowest goal at depth $d$, when is Breadth-First Search (BFS) guaranteed to be optimal?",
+        "options": [
+          "Always, regardless of step costs",
+          "Only when the state space is a tree with no cycles",
+          "Whenever path cost is a non-decreasing function of node depth (for example, all step costs are identical)",
+          "Only when step costs are strictly negative"
+        ],
+        "optionRationales": [
+          "BFS ignores step costs, so if deeper paths have smaller total cost, BFS is not optimal.",
+          "Even in a tree, varying positive step costs can make a deeper goal cheaper than a shallower one.",
+          "Because BFS always finds the shallowest goal first, it is optimal whenever path cost is a non-decreasing function of depth.",
+          "Negative step costs violate non-decreasing depth cost and break optimality."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because BFS always finds the shallowest goal first, it is optimal whenever path cost is a non-decreasing function of depth."
+      },
+      {
+        "id": "AI_U1_Q11",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Breadth-First Search (BFS)",
+        "difficulty": "Medium",
+        "number": 11,
+        "question": "What are the worst-case time and space complexities of Breadth-First Search (BFS) when the goal test is applied at node generation (with branching factor $b$ and goal depth $d$)?",
+        "options": [
+          "Time: $O(b^d)$, Space: $O(bd)$",
+          "Time: $O(b^{d+1})$, Space: $O(b^d)$",
+          "Time: $O(b^m)$, Space: $O(bm)$",
+          "Time: $O(b^d)$, Space: $O(b^d)$"
+        ],
+        "optionRationales": [
+          "$O(bd)$ space is characteristic of DFS/IDDFS, not BFS.",
+          "$O(b^{d+1})$ time occurs when the goal test is delayed until node expansion rather than applied at generation.",
+          "$O(b^m)$ and $O(bm)$ are the complexities of Depth-First Search.",
+          "Testing at generation stops at depth $d$ without expanding level $d$, yielding $O(b^d)$ time and $O(b^d)$ space."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Testing at generation stops at depth $d$ without expanding level $d$, yielding $O(b^d)$ time and $O(b^d)$ space."
+      },
+      {
+        "id": "AI_U1_Q12",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Depth-First Search (DFS)",
+        "difficulty": "Easy",
+        "number": 12,
+        "question": "Why is tree-search Depth-First Search (DFS) considered incomplete in infinite state spaces or graphs with cycles?",
+        "options": [
+          "It can descend infinitely down a branch that contains no goal",
+          "It runs out of memory before reaching depth $d$",
+          "It expands nodes in order of decreasing path cost",
+          "It fails to generate all successors of the initial state"
+        ],
+        "optionRationales": [
+          "Without a depth limit or cycle checking, DFS can follow an infinite path or loop forever without ever backtracking to the branch containing the goal.",
+          "DFS uses only $O(bm)$ space, so memory is not the reason for its incompleteness.",
+          "DFS does not consider path cost at all.",
+          "DFS generates successors normally; it simply explores one branch completely before trying siblings."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Without a depth limit or cycle checking, DFS can follow an infinite path or loop forever without ever backtracking to the branch containing the goal."
+      },
+      {
+        "id": "AI_U1_Q13",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Uniform Cost Search (UCS)",
+        "difficulty": "Medium",
+        "number": 13,
+        "question": "In Uniform Cost Search (UCS), why must the goal test be performed when a node is selected for expansion rather than when it is first generated?",
+        "options": [
+          "Because UCS uses a LIFO stack instead of a priority queue",
+          "Because the first path generated to a goal might have a higher cost than another path still in the frontier",
+          "Because generating a goal node does not compute its $g(n)$ value",
+          "Because testing at generation increases space complexity from $O(bd)$ to $O(b^d)$"
+        ],
+        "optionRationales": [
+          "UCS uses a min-priority queue ordered by $g(n)$, not a LIFO stack.",
+          "A suboptimal path to the goal may be generated early; only when the goal node is popped as the minimum-$g(n)$ node in the frontier is its optimality guaranteed.",
+          "The path cost $g(n)$ is computed upon generation so the node can be placed in the priority queue.",
+          "UCS already has exponential space complexity; delaying the goal test is required for optimality."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "A suboptimal path to the goal may be generated early; only when the goal node is popped as the minimum-$g(n)$ node in the frontier is its optimality guaranteed."
+      },
+      {
+        "id": "AI_U1_Q14",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Uniform Cost Search (UCS)",
+        "difficulty": "Hard",
+        "number": 14,
+        "question": "What are the worst-case time and space complexities of Uniform Cost Search if the optimal solution cost is $C^*$ and every action costs at least $\\epsilon > 0$?",
+        "options": [
+          "$O(b^d)$ for time and $O(bd)$ for space",
+          "$O(C^* / \\epsilon)$ for both time and space",
+          "$O(b^{1 + \\lfloor C^* / \\epsilon \\rfloor})$ for both time and space",
+          "$O(b^{C^* \\cdot \\epsilon})$ for time and $O(b^{C^*})$ for space"
+        ],
+        "optionRationales": [
+          "UCS's complexity depends on cost $C^*$ and minimum step cost $\\epsilon$, not just shallowest depth $d$, and its space is exponential.",
+          "The number of explored nodes grows exponentially with the effective depth $\\lfloor C^*/\\epsilon \\rfloor$, not linearly.",
+          "UCS explores all paths with cost up to $C^*$; with minimum step cost $\\epsilon$, the effective search depth is at most $1 + \\lfloor C^*/\\epsilon \\rfloor$, giving $O(b^{1 + \\lfloor C^*/\\epsilon \\rfloor})$ time and space.",
+          "Dividing by $\\epsilon$ (not multiplying) gives the maximum number of steps before reaching cost $C^*$."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "UCS explores all paths with cost up to $C^*$; with minimum step cost $\\epsilon$, the effective search depth is at most $1 + \\lfloor C^*/\\epsilon \\rfloor$, giving $O(b^{1 + \\lfloor C^*/\\epsilon \\rfloor})$ time and space."
+      },
+      {
+        "id": "AI_U1_Q15",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Uniform Cost Search (UCS)",
+        "difficulty": "Hard",
+        "number": 15,
+        "question": "What happens to the completeness and optimality of Uniform Cost Search if the state space contains zero-cost edges forming a cycle?",
+        "options": [
+          "UCS remains complete and optimal in both tree search and graph search",
+          "UCS automatically detects zero-cost cycles without an explored set",
+          "UCS becomes optimal only if the branching factor $b = 1$",
+          "Tree-search UCS can get stuck in an infinite loop, losing completeness"
+        ],
+        "optionRationales": [
+          "In tree search without cycle checking, zero-cost cycles allow infinite zero-cost paths to be expanded forever.",
+          "Tree-search UCS has no explored set and cannot detect repeated states in zero-cost cycles.",
+          "Even with $b=1$, a zero-cost self-loop causes an infinite loop in tree search.",
+          "Because path cost never increases along a zero-cost cycle, tree-search UCS can expand those nodes infinitely and fail to reach a positive-cost goal."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because path cost never increases along a zero-cost cycle, tree-search UCS can expand those nodes infinitely and fail to reach a positive-cost goal."
+      },
+      {
+        "id": "AI_U1_Q16",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Iterative Deepening Search (IDDFS)",
+        "difficulty": "Medium",
+        "number": 16,
+        "question": "Why does Iterative Deepening Depth-First Search (IDDFS) have the same asymptotic time complexity $O(b^d)$ as BFS despite repeatedly regenerating shallow nodes?",
+        "options": [
+          "Because in a tree with constant branching factor $b > 1$, the vast majority of nodes reside at the bottom level $d$",
+          "Because IDDFS caches all previously expanded levels in a hash table",
+          "Because IDDFS skips even-numbered depth limits",
+          "Because IDDFS prunes all branches whose path cost exceeds $d$"
+        ],
+        "optionRationales": [
+          "In an exponential tree, level $d$ is generated once, level $d-1$ twice, etc., so the total work is bounded by $O(b^d)$ with only a small constant overhead factor.",
+          "Caching all levels would ruin IDDFS's $O(bd)$ space advantage; it does not cache them.",
+          "Standard IDDFS increments the depth limit by 1 each iteration.",
+          "IDDFS is an uninformed search that bounds depth, not path cost."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "In an exponential tree, level $d$ is generated once, level $d-1$ twice, etc., so the total work is bounded by $O(b^d)$ with only a small constant overhead factor."
+      },
+      {
+        "id": "AI_U1_Q17",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Bidirectional Search",
+        "difficulty": "Medium",
+        "number": 17,
+        "question": "In Bidirectional Search using BFS from both the start and goal states, what is the primary factor reducing time complexity from $O(b^d)$ to $O(b^{d/2})$?",
+        "options": [
+          "It uses an admissible heuristic to prune half the branching factor",
+          "Two exponential trees of depth $d/2$ contain exponentially fewer nodes than one tree of depth $d$",
+          "It stores only one frontier in memory at a time",
+          "It reduces the branching factor $b$ to $\\sqrt{b}$ at every level"
+        ],
+        "optionRationales": [
+          "Standard bidirectional BFS is uninformed and does not require a heuristic.",
+          "Because $b^{d/2} + b^{d/2} \\ll b^d$, meeting in the middle cuts the exponent in half.",
+          "Bidirectional search must keep at least one full frontier in memory to check for intersection.",
+          "The branching factor $b$ remains unchanged; the search depth per tree is halved."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because $b^{d/2} + b^{d/2} \\ll b^d$, meeting in the middle cuts the exponent in half."
+      },
+      {
+        "id": "AI_U1_Q18",
+        "unit": 1,
+        "topicId": 1,
+        "topicName": "Unit 1: Introduction & Uninformed Search",
+        "subtopic": "Bidirectional Search",
+        "difficulty": "Medium",
+        "number": 18,
+        "question": "Which problem characteristic makes standard Bidirectional Search difficult or impractical to apply?",
+        "options": [
+          "The branching factor is small and constant",
+          "All step costs are equal to 1",
+          "Actions are not easily reversible, or the goal is defined abstractly rather than as a single explicit state",
+          "The state space is finite and undirected"
+        ],
+        "optionRationales": [
+          "A small constant branching factor makes bidirectional search very efficient.",
+          "Unit step costs make bidirectional BFS optimal and straightforward.",
+          "Backward search requires computing predecessors (reversing actions) and starting from explicit goal state(s); abstract goals (like 'checkmate' in chess) or irreversible actions hinder this.",
+          "Finite undirected state spaces are ideal for bidirectional search."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Backward search requires computing predecessors (reversing actions) and starting from explicit goal state(s); abstract goals (like 'checkmate' in chess) or irreversible actions hinder this."
+      },
+      {
+        "id": "AI_U2_Q19",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Greedy Best-First Search",
+        "difficulty": "Easy",
+        "number": 19,
+        "question": "What evaluation function $f(n)$ does Greedy Best-First Search use to order its frontier?",
+        "options": [
+          "$f(n) = g(n)$",
+          "$f(n) = g(n) + h(n)$",
+          "$f(n) = h(n) - g(n)$",
+          "$f(n) = h(n)$"
+        ],
+        "optionRationales": [
+          "$f(n) = g(n)$ is Uniform Cost Search.",
+          "$f(n) = g(n) + h(n)$ is A* search.",
+          "Subtracting $g(n)$ from $h(n)$ is not a standard search evaluation function.",
+          "Greedy Best-First Search expands the node that appears closest to the goal according to the heuristic $h(n)$ alone."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Greedy Best-First Search expands the node that appears closest to the goal according to the heuristic $h(n)$ alone."
+      },
+      {
+        "id": "AI_U2_Q20",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Greedy Best-First Search",
+        "difficulty": "Medium",
+        "number": 20,
+        "question": "Why is Greedy Best-First Search neither optimal nor complete in tree search?",
+        "options": [
+          "Because it ignores path cost $g(n)$ and can be led into infinite loops or suboptimal dead-end paths by misleading heuristic values",
+          "Because it always expands nodes in breadth-first order",
+          "Because it requires a consistent heuristic to terminate",
+          "Because its priority queue only stores a single path at a time"
+        ],
+        "optionRationales": [
+          "Ignoring $g(n)$ means it can chase an appealing heuristic down an infinite loop (losing completeness) or find a high-cost path before a cheaper one (losing optimality).",
+          "Greedy Best-First Search is heuristic-driven, not breadth-first.",
+          "Even with a consistent heuristic, Greedy Best-First Search can still be suboptimal because it ignores $g(n)$.",
+          "It maintains a full frontier priority queue, not just a single path."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Ignoring $g(n)$ means it can chase an appealing heuristic down an infinite loop (losing completeness) or find a high-cost path before a cheaper one (losing optimality)."
+      },
+      {
+        "id": "AI_U2_Q21",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Admissible Heuristics",
+        "difficulty": "Easy",
+        "number": 21,
+        "question": "A heuristic function $h(n)$ is defined as 'admissible' if for every node $n$:",
+        "options": [
+          "$h(n) \\ge h^*(n)$, where $h^*(n)$ is the true minimal cost from $n$ to a goal",
+          "$0 \\le h(n) \\le h^*(n)$, where $h^*(n)$ is the true minimal cost from $n$ to a goal",
+          "$h(n) = g(n) + h^*(n)$",
+          "$h(n) > 0$ for all non-goal nodes"
+        ],
+        "optionRationales": [
+          "Overestimating $h^*(n)$ violates admissibility and can cause A* to miss the optimal path.",
+          "An admissible heuristic never overestimates the true minimum cost $h^*(n)$ to reach a goal.",
+          "Admissibility relates $h(n)$ to $h^*(n)$ alone, independent of $g(n)$.",
+          "An admissible heuristic is allowed to be 0 at non-goal nodes (e.g., $h(n) = 0$ is trivially admissible)."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "An admissible heuristic never overestimates the true minimum cost $h^*(n)$ to reach a goal."
+      },
+      {
+        "id": "AI_U2_Q22",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Consistent Heuristics",
+        "difficulty": "Medium",
+        "number": 22,
+        "question": "Which inequality defines a 'consistent' (monotonic) heuristic $h(n)$ for every node $n$ and every successor $n'$ generated by action $a$ with step cost $c(n, a, n')$?",
+        "options": [
+          "$h(n) \\ge c(n, a, n') + h(n')$",
+          "$h(n) \\le c(n, a, n') - h(n')$",
+          "$h(n) \\le c(n, a, n') + h(n')$ (with $h(G) = 0$)",
+          "$g(n) + h(n) \\ge g(n') + h(n')$"
+        ],
+        "optionRationales": [
+          "This reverses the triangle inequality and would allow $h(n)$ to overestimate $h^*(n)$.",
+          "Subtracting $h(n')$ is not the triangle inequality condition.",
+          "Consistency is a form of the triangle inequality: the estimated cost from $n$ cannot exceed the step cost to $n'$ plus the estimated cost from $n'$, ensuring $f(n)$ is non-decreasing along any path.",
+          "Consistency ensures $f(n') \\ge f(n)$, not $f(n) \\ge f(n')$."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Consistency is a form of the triangle inequality: the estimated cost from $n$ cannot exceed the step cost to $n'$ plus the estimated cost from $n'$, ensuring $f(n)$ is non-decreasing along any path."
+      },
+      {
+        "id": "AI_U2_Q23",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Admissibility vs. Consistency",
+        "difficulty": "Medium",
+        "number": 23,
+        "question": "What is the exact logical relationship between admissibility and consistency of a heuristic (assuming $h(G) = 0$ for all goal states $G$)?",
+        "options": [
+          "Admissibility and consistency are mathematically equivalent",
+          "Every admissible heuristic is consistent, but not every consistent heuristic is admissible",
+          "Admissibility and consistency are mutually exclusive properties",
+          "Every consistent heuristic is admissible, but not every admissible heuristic is consistent"
+        ],
+        "optionRationales": [
+          "It is easy to construct admissible heuristics that violate the triangle inequality on a single edge.",
+          "This reverses the true implication: consistency implies admissibility (by induction on path length), not vice versa.",
+          "Most standard heuristics (like Manhattan distance or straight-line distance) are both consistent and admissible.",
+          "By induction from any goal state with $h(G)=0$, consistency implies admissibility, whereas an admissible heuristic can still violate $h(n) \\le c(n,a,n') + h(n')$."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "By induction from any goal state with $h(G)=0$, consistency implies admissibility, whereas an admissible heuristic can still violate $h(n) \\le c(n,a,n') + h(n')$."
+      },
+      {
+        "id": "AI_U2_Q24",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "A* Graph Search Optimality",
+        "difficulty": "Hard",
+        "number": 24,
+        "question": "In A* graph search (where each state is expanded at most once and never re-opened from the closed list), what condition on $h(n)$ guarantees optimality?",
+        "options": [
+          "Consistency (monotonicity) is sufficient",
+          "Admissibility alone is always sufficient",
+          "Strict positivity $h(n) > 0$ for all states is required",
+          "No heuristic condition can guarantee optimality in graph search"
+        ],
+        "optionRationales": [
+          "With a consistent heuristic, $f$-values are non-decreasing along any path, so the first time A* selects a state for expansion, it has already found the optimal path to that state.",
+          "An admissible but inconsistent heuristic can cause A* graph search to expand a state via a suboptimal path first and discard the optimal path later if re-opening is disallowed.",
+          "Strict positivity is neither necessary nor sufficient for optimality.",
+          "Consistency guarantees that A* graph search is optimal without needing to re-open closed nodes."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "With a consistent heuristic, $f$-values are non-decreasing along any path, so the first time A* selects a state for expansion, it has already found the optimal path to that state."
+      },
+      {
+        "id": "AI_U2_Q25",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Inconsistency in A* Search",
+        "difficulty": "Hard",
+        "number": 25,
+        "question": "Suppose an admissible but inconsistent heuristic is used in A* graph search, and the algorithm is modified to allow re-opening closed nodes whenever a cheaper $g(n)$ is discovered. What is the worst-case consequence of this inconsistency?",
+        "options": [
+          "A* loses completeness even on finite graphs",
+          "A* may re-expand the same states exponentially many times in the number of graph vertices",
+          "A* returns a suboptimal solution despite re-opening closed nodes",
+          "A* reduces to Uniform Cost Search and expands every vertex exactly once"
+        ],
+        "optionRationales": [
+          "Re-opening closed nodes with an admissible heuristic preserves both completeness and optimality on finite graphs.",
+          "Martelli (1977) showed that with an admissible but inconsistent heuristic and node re-opening, A* can take $\\Omega(2^{|V|})$ node expansions in the worst case.",
+          "Allowing re-opening restores optimality for admissible heuristics; the penalty is worst-case exponential re-expansions.",
+          "With a non-zero inconsistent heuristic, A* does not reduce to UCS and can expand vertices many times."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Martelli (1977) showed that with an admissible but inconsistent heuristic and node re-opening, A* can take $\\Omega(2^{|V|})$ node expansions in the worst case."
+      },
+      {
+        "id": "AI_U2_Q26",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Heuristic Dominance",
+        "difficulty": "Medium",
+        "number": 26,
+        "question": "If two admissible heuristics $h_1$ and $h_2$ satisfy $h_2(n) \\ge h_1(n)$ for all nodes $n$, what can be said about A* search using $h_2$ compared to $h_1$?",
+        "options": [
+          "$h_1$ dominates $h_2$ and expands fewer nodes",
+          "Both expand the exact same set of nodes on every problem instance",
+          "$h_2$ dominates $h_1$ and will never expand more nodes than $h_1$ (ignoring tie-breaking at $f(n) = C^*$)",
+          "$h_2$ is guaranteed to be inconsistent"
+        ],
+        "optionRationales": [
+          "A higher admissible heuristic is closer to $h^*(n)$ and therefore more informed, so $h_2$ dominates $h_1$, not vice versa.",
+          "Whenever $h_2(n) > h_1(n)$ pushes $g(n) + h_2(n) > C^*$, A* with $h_2$ avoids expanding nodes that $h_1$ must expand.",
+          "Every node surely expanded by $h_2$ has $g(n)+h_2(n) < C^*$, which implies $g(n)+h_1(n) < C^*$, so $h_2$ expands a subset of the nodes expanded by $h_1$ (modulo ties at $C^*$).",
+          "Higher admissible heuristics can still be perfectly consistent (e.g., Manhattan distance dominates misplaced tiles and is consistent)."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Every node surely expanded by $h_2$ has $g(n)+h_2(n) < C^*$, which implies $g(n)+h_1(n) < C^*$, so $h_2$ expands a subset of the nodes expanded by $h_1$ (modulo ties at $C^*$)."
+      },
+      {
+        "id": "AI_U2_Q27",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Heuristic Design (8-Puzzle)",
+        "difficulty": "Medium",
+        "number": 27,
+        "question": "For the 8-puzzle, why is the Manhattan distance heuristic both admissible and consistent, and how does it compare to the 'number of misplaced tiles' heuristic?",
+        "options": [
+          "Each move changes Manhattan distance by at most 2; it is dominated by misplaced tiles",
+          "Each move changes Manhattan distance by exactly 1; it is incomparable with misplaced tiles",
+          "Manhattan distance is admissible but not consistent; it equals misplaced tiles on all states",
+          "Each move changes Manhattan distance by at most 1; it dominates misplaced tiles"
+        ],
+        "optionRationales": [
+          "Moving one tile one step orthogonally changes its Manhattan distance by $\\pm 1$ (at most 1), and Manhattan distance is always $\\ge$ misplaced tiles.",
+          "Because every misplaced tile is at Manhattan distance at least 1, Manhattan distance is always $\\ge$ misplaced tiles and therefore dominates it.",
+          "Since a single unit-cost move reduces Manhattan distance by at most 1, $h(n) \\le 1 + h(n')$, making it consistent as well as admissible.",
+          "Each unit move changes one tile's Manhattan distance by at most 1 (ensuring consistency/admissibility), and every misplaced tile contributes at least 1 to Manhattan distance, so it dominates misplaced tiles."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Each unit move changes one tile's Manhattan distance by at most 1 (ensuring consistency/admissibility), and every misplaced tile contributes at least 1 to Manhattan distance, so it dominates misplaced tiles."
+      },
+      {
+        "id": "AI_U2_Q28",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Composite Heuristics",
+        "difficulty": "Easy",
+        "number": 28,
+        "question": "Given a collection of admissible heuristics $h_1(n), h_2(n), \\dots, h_k(n)$, which composite function is guaranteed to remain admissible while being as informative as possible?",
+        "options": [
+          "$h(n) = \\max(h_1(n), h_2(n), \\dots, h_k(n))$",
+          "$h(n) = \\sum_{i=1}^{k} h_i(n)$",
+          "$h(n) = \\min(h_1(n), h_2(n), \\dots, h_k(n))$",
+          "$h(n) = \\prod_{i=1}^{k} h_i(n)$"
+        ],
+        "optionRationales": [
+          "Since each $h_i(n) \\le h^*(n)$, their maximum is also $\\le h^*(n)$ and dominates every individual $h_i$.",
+          "Summing arbitrary admissible heuristics can easily exceed $h^*(n)$ unless they come from disjoint pattern databases.",
+          "The minimum is admissible but is the least informative choice.",
+          "The product of admissible heuristics can easily overestimate $h^*(n)$."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Since each $h_i(n) \\le h^*(n)$, their maximum is also $\\le h^*(n)$ and dominates every individual $h_i$."
+      },
+      {
+        "id": "AI_U2_Q29",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "IDA* Search",
+        "difficulty": "Medium",
+        "number": 29,
+        "question": "How does Iterative Deepening A* (IDA*) resolve the primary practical bottleneck of standard A* search?",
+        "options": [
+          "It eliminates the need for an admissible heuristic",
+          "It performs depth-first searches bounded by an $f$-cost cutoff rather than storing all explored nodes, reducing space complexity to linear $O(bd)$",
+          "It uses a hash table to store all nodes at depth $d/2$",
+          "It runs in polynomial time on all NP-hard search problems"
+        ],
+        "optionRationales": [
+          "IDA* still relies on an admissible heuristic to guarantee optimal solutions.",
+          "A* typically runs out of memory before time; IDA* combines A*'s $f$-cost ordering with DFS's linear memory footprint $O(bd)$.",
+          "Storing nodes at depth $d/2$ is exponential in memory and characterizes bidirectional search, not IDA*.",
+          "IDA* can still expand exponentially many nodes in the worst case."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "A* typically runs out of memory before time; IDA* combines A*'s $f$-cost ordering with DFS's linear memory footprint $O(bd)$."
+      },
+      {
+        "id": "AI_U2_Q30",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "IDA* Search",
+        "difficulty": "Medium",
+        "number": 30,
+        "question": "In IDA*, how is the new $f$-cost threshold determined for the next iteration when the current iteration fails to find a goal?",
+        "options": [
+          "The current threshold is incremented by 1",
+          "The current threshold is doubled",
+          "The minimum $f$-value among all nodes that exceeded the current threshold",
+          "The maximum $f$-value among all nodes expanded in the current iteration"
+        ],
+        "optionRationales": [
+          "Incrementing by 1 only works for unit-cost integer problems and can skip over non-integer costs or waste iterations.",
+          "Doubling the threshold could overshoot the optimal cost $C^*$ and cause IDA* to return a suboptimal solution.",
+          "Setting the next cutoff to the smallest $f(n)$ that exceeded the previous cutoff ensures no optimal solution is skipped and at least one new node is expanded.",
+          "All expanded nodes had $f(n) \\le$ current threshold, so their maximum would not increase the threshold."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Setting the next cutoff to the smallest $f(n)$ that exceeded the previous cutoff ensures no optimal solution is skipped and at least one new node is expanded."
+      },
+      {
+        "id": "AI_U2_Q31",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Weighted A* Search",
+        "difficulty": "Hard",
+        "number": 31,
+        "question": "In Weighted A* search with evaluation function $f(n) = g(n) + w \\cdot h(n)$ where $w > 1$ and $h$ is admissible, what formal guarantee holds for the returned solution cost $C$?",
+        "options": [
+          "$C = C^*$ (exact optimality is preserved)",
+          "$C \\le C^* + w$",
+          "$C \\le C^* / w$",
+          "$C \\le w \\cdot C^*$ (bounded suboptimality)"
+        ],
+        "optionRationales": [
+          "Multiplying $h(n)$ by $w > 1$ makes the heuristic inadmissible, sacrificing exact optimality for speed.",
+          "The bound is multiplicative ($w \\cdot C^*$), not additive ($C^* + w$).",
+          "Since $C^*$ is optimal, no valid solution can have cost less than $C^*$.",
+          "Weighted A* is guaranteed to return a solution whose cost is at most $w$ times the optimal cost $C^*$."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Weighted A* is guaranteed to return a solution whose cost is at most $w$ times the optimal cost $C^*$."
+      },
+      {
+        "id": "AI_U2_Q32",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Hill Climbing",
+        "difficulty": "Easy",
+        "number": 32,
+        "question": "Which state-space landscape feature causes steepest-ascent Hill Climbing to stall even though higher-value states exist nearby along a diagonal axis?",
+        "options": [
+          "A ridge",
+          "A global maximum",
+          "A convex bowl",
+          "An admissible plateau"
+        ],
+        "optionRationales": [
+          "A ridge is a sequence of local maxima aligned diagonally relative to the allowed step directions, so every single axis-aligned move goes downhill and steepest-ascent stalls.",
+          "At a global maximum, no higher-value state exists anywhere in the landscape.",
+          "In a convex maximization landscape (concave objective), hill climbing reaches the global optimum.",
+          "'Admissible plateau' is not a standard local search landscape term."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "A ridge is a sequence of local maxima aligned diagonally relative to the allowed step directions, so every single axis-aligned move goes downhill and steepest-ascent stalls."
+      },
+      {
+        "id": "AI_U2_Q33",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Simulated Annealing",
+        "difficulty": "Medium",
+        "number": 33,
+        "question": "In Simulated Annealing (maximizing an objective $E$), if a randomly chosen neighbor has $\\Delta E = E(\\text{next}) - E(\\text{current}) < 0$, with what probability is the worse move accepted?",
+        "options": [
+          "$1 - e^{\\Delta E / T}$",
+          "$e^{\\Delta E / T}$",
+          "$e^{-\\Delta E / T}$",
+          "$\\Delta E / T$"
+        ],
+        "optionRationales": [
+          "When $\\Delta E < 0$ is very negative, $1 - e^{\\Delta E/T}$ approaches 1, which would accept terrible moves with high probability.",
+          "Because $\\Delta E < 0$ and $T > 0$, $e^{\\Delta E / T} \\in (0, 1)$, decreasing as the move gets worse or as temperature $T$ cools.",
+          "Since $\\Delta E < 0$, $-\\Delta E / T > 0$, making $e^{-\\Delta E / T} > 1$, which is not a valid probability.",
+          "$\\Delta E / T$ is negative and cannot be a probability."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because $\\Delta E < 0$ and $T > 0$, $e^{\\Delta E / T} \\in (0, 1)$, decreasing as the move gets worse or as temperature $T$ cools."
+      },
+      {
+        "id": "AI_U2_Q34",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Local Beam Search",
+        "difficulty": "Medium",
+        "number": 34,
+        "question": "How does Local Beam Search with beam width $k$ fundamentally differ from running $k$ independent Random-Restart Hill Climbing searches in parallel?",
+        "options": [
+          "Local Beam Search uses $O(1)$ memory regardless of $k$",
+          "Local Beam Search accepts downhill moves using a temperature schedule",
+          "Local Beam Search shares information across all $k$ threads by pooling all successors and keeping the globally best $k$ states",
+          "Local Beam Search guarantees finding the global optimum in finite spaces"
+        ],
+        "optionRationales": [
+          "Local Beam Search must store $k$ states and all of their successors simultaneously.",
+          "Using a temperature schedule to accept downhill moves defines Simulated Annealing, not Local Beam Search.",
+          "Pooling all successors of the $k$ states and selecting the top $k$ lets productive search regions recruit resources away from unfruitful ones.",
+          "Like hill climbing, Local Beam Search is a local heuristic method and does not guarantee global optimality."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Pooling all successors of the $k$ states and selecting the top $k$ lets productive search regions recruit resources away from unfruitful ones."
+      },
+      {
+        "id": "AI_U2_Q35",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Genetic Algorithms",
+        "difficulty": "Easy",
+        "number": 35,
+        "question": "What is the primary role of the mutation operator in a Genetic Algorithm?",
+        "options": [
+          "To combine building blocks from two high-fitness parent chromosomes",
+          "To sort the population strictly by fitness before selection",
+          "To guarantee that fitness monotonically increases every generation",
+          "To maintain genetic diversity and allow escape from local optima by introducing alleles absent from the current population"
+        ],
+        "optionRationales": [
+          "Combining building blocks from two parents is the role of the crossover (recombination) operator.",
+          "Sorting by fitness is part of rank-based selection or elitism, not mutation.",
+          "Mutation can decrease an individual's fitness; elitism, not mutation, preserves the best fitness across generations.",
+          "Without mutation, crossover alone can never restore an allele lost from every individual in the population, leading to premature convergence."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Without mutation, crossover alone can never restore an allele lost from every individual in the population, leading to premature convergence."
+      },
+      {
+        "id": "AI_U2_Q36",
+        "unit": 2,
+        "topicId": 2,
+        "topicName": "Unit 2: Informed & Local Search",
+        "subtopic": "Local Beam Search",
+        "difficulty": "Medium",
+        "number": 36,
+        "question": "Which modification specifically addresses Local Beam Search's tendency to concentrate all $k$ states in a single small region of the search space?",
+        "options": [
+          "Stochastic Beam Search, which selects the next $k$ successors probabilistically in proportion to their value",
+          "Increasing the branching factor $b$ artificially",
+          "Replacing the objective function with a constant heuristic",
+          "Removing all successors that improve upon their parent"
+        ],
+        "optionRationales": [
+          "By choosing $k$ successors randomly with probability increasing in their value (similar to natural selection), Stochastic Beam Search preserves diversity across the beam.",
+          "Artificially increasing $b$ increases computation without solving premature convergence.",
+          "A constant heuristic removes all search guidance.",
+          "Discarding improving successors would prevent the search from climbing toward optima."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "By choosing $k$ successors randomly with probability increasing in their value (similar to natural selection), Stochastic Beam Search preserves diversity across the beam."
+      },
+      {
+        "id": "AI_U3_Q37",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Adversarial Search Fundamentals",
+        "difficulty": "Easy",
+        "number": 37,
+        "question": "In classical adversarial search (such as Chess or Tic-Tac-Toe), what does the 'zero-sum' assumption mean?",
+        "options": [
+          "Both players always finish the game with a score of zero",
+          "One player's gain is strictly equal to the other player's loss, so the sum of utilities at every terminal state is constant (typically 0)",
+          "The branching factor of the game tree decreases to zero at the leaves",
+          "No player has a winning strategy from the initial state"
+        ],
+        "optionRationales": [
+          "Individual payoffs can be positive or negative (e.g., +1 and -1); only their sum is zero.",
+          "Zero-sum means purely competitive payoffs: $U_1(s) + U_2(s) = 0$ (or a constant) at all terminal states.",
+          "Zero-sum refers to player utility payoffs, not tree branching structure.",
+          "Many zero-sum games (like Connect Four) have a forced winning strategy for one player."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Zero-sum means purely competitive payoffs: $U_1(s) + U_2(s) = 0$ (or a constant) at all terminal states."
+      },
+      {
+        "id": "AI_U3_Q38",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Minimax Algorithm",
+        "difficulty": "Easy",
+        "number": 38,
+        "question": "What are the time and space complexities of the standard recursive Minimax algorithm on a game tree with maximum depth $m$ and branching factor $b$?",
+        "options": [
+          "Time: $O(b^m)$, Space: $O(b^m)$",
+          "Time: $O(b^{m/2})$, Space: $O(bm)$",
+          "Time: $O(b^m)$, Space: $O(bm)$",
+          "Time: $O(bm)$, Space: $O(m)$"
+        ],
+        "optionRationales": [
+          "Because Minimax performs a depth-first exploration of the game tree, it does not need $O(b^m)$ space.",
+          "$O(b^{m/2})$ time is achieved by Alpha-Beta pruning with optimal move ordering, not plain Minimax.",
+          "Minimax visits all $O(b^m)$ nodes via depth-first recursion, requiring $O(bm)$ space (or $O(m)$ if generating one action at a time).",
+          "Minimax must evaluate the full exponential tree of size $O(b^m)$, not $O(bm)$."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Minimax visits all $O(b^m)$ nodes via depth-first recursion, requiring $O(bm)$ space (or $O(m)$ if generating one action at a time)."
+      },
+      {
+        "id": "AI_U3_Q39",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Minimax Algorithm",
+        "difficulty": "Medium",
+        "number": 39,
+        "question": "Suppose MAX plays an optimal Minimax strategy, but the opponent MIN plays suboptimally (making mistakes). What happens to MAX's outcome?",
+        "options": [
+          "MAX's outcome can drop below the Minimax value because Minimax assumes an optimal opponent",
+          "MAX is guaranteed to achieve the highest possible payoff against that specific suboptimal opponent",
+          "The game tree becomes infinite and Minimax fails to terminate",
+          "MAX is guaranteed at least the Minimax value, though another non-Minimax strategy might exploit MIN's mistakes even more"
+        ],
+        "optionRationales": [
+          "Minimax computes a worst-case lower bound for MAX; a suboptimal MIN can never force MAX below that bound.",
+          "A riskier non-Minimax move could sometimes yield a higher expected payoff against a known weak opponent than the conservative Minimax move.",
+          "A finite game tree remains finite regardless of how MIN plays.",
+          "MAX will always achieve at least the Minimax value, though it might miss opportunities to win even more against a predictable suboptimal opponent."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "MAX will always achieve at least the Minimax value, though it might miss opportunities to win even more against a predictable suboptimal opponent."
+      },
+      {
+        "id": "AI_U3_Q40",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Multiplayer Adversarial Search",
+        "difficulty": "Medium",
+        "number": 40,
+        "question": "How is the Minimax algorithm generalized to deterministic games with three or more players (non-zero-sum multiplayer games)?",
+        "options": [
+          "Each node stores a utility vector $\\langle v_1, v_2, \\dots, v_n \\rangle$, and at player $i$'s turn, player $i$ selects the child maximizing component $v_i$",
+          "All opponents are merged into a single MIN player who minimizes player 1's utility",
+          "Each node stores a single scalar equal to the average of all players' utilities",
+          "Standard Alpha-Beta pruning applies unchanged to the sum of utilities"
+        ],
+        "optionRationales": [
+          "In multiplayer games, single scalar values are replaced by utility vectors, and each player maximizes their own component at their turn (assuming no alliances).",
+          "Merging opponents into a single adversarial MIN (paranoid assumption) is a heuristic simplification, not the exact multiplayer generalization.",
+          "Averaging utilities ignores individual players' self-interested incentives.",
+          "Standard Alpha-Beta relies on the two-player zero-sum opposition property and does not apply directly to general multiplayer utility vectors."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "In multiplayer games, single scalar values are replaced by utility vectors, and each player maximizes their own component at their turn (assuming no alliances)."
+      },
+      {
+        "id": "AI_U3_Q41",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Alpha-Beta Pruning",
+        "difficulty": "Easy",
+        "number": 41,
+        "question": "In Alpha-Beta pruning, what do the parameters $\\alpha$ and $\\beta$ represent at any point during the search?",
+        "options": [
+          "$\\alpha$ is the search depth limit; $\\beta$ is the branching factor",
+          "$\\alpha$ is the highest-value choice found so far along the path for MAX; $\\beta$ is the lowest-value choice found so far along the path for MIN",
+          "$\\alpha$ is the lowest-value choice found so far for MAX; $\\beta$ is the highest-value choice found so far for MIN",
+          "$\\alpha$ is the probability of a chance event; $\\beta$ is the utility bound"
+        ],
+        "optionRationales": [
+          "$\\alpha$ and $\\beta$ are utility bounds, not structural tree parameters.",
+          "$\\alpha$ tracks MAX's best guaranteed lower bound and $\\beta$ tracks MIN's best guaranteed upper bound along the current path.",
+          "This swaps the definitions: MAX maximizes (so $\\alpha$ is the highest value for MAX) and MIN minimizes (so $\\beta$ is the lowest value for MIN).",
+          "Chance probabilities appear in Expectiminimax, not standard Alpha-Beta pruning."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "$\\alpha$ tracks MAX's best guaranteed lower bound and $\\beta$ tracks MIN's best guaranteed upper bound along the current path."
+      },
+      {
+        "id": "AI_U3_Q42",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Alpha-Beta Pruning",
+        "difficulty": "Easy",
+        "number": 42,
+        "question": "Under what condition does Alpha-Beta pruning cut off the remaining siblings of the current node?",
+        "options": [
+          "$\\alpha < \\beta$",
+          "$\\alpha + \\beta = 0$",
+          "$\\alpha \\ge \\beta$",
+          "$\\alpha = -\\infty$"
+        ],
+        "optionRationales": [
+          "When $\\alpha < \\beta$, the search window is still open and remaining children could still affect the root value.",
+          "$\\alpha + \\beta = 0$ is not a pruning condition.",
+          "When $\\alpha \\ge \\beta$, the current subtree cannot improve upon an already-guaranteed option higher up the tree, so remaining siblings are safely pruned.",
+          "$\\alpha = -\\infty$ is the initial value at the root before any leaf is evaluated."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "When $\\alpha \\ge \\beta$, the current subtree cannot improve upon an already-guaranteed option higher up the tree, so remaining siblings are safely pruned."
+      },
+      {
+        "id": "AI_U3_Q43",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Alpha-Beta Pruning",
+        "difficulty": "Easy",
+        "number": 43,
+        "question": "Does Alpha-Beta pruning ever return a different root value or move than standard Minimax on the same finite game tree?",
+        "options": [
+          "Yes, whenever move ordering is suboptimal",
+          "Yes, because it uses an approximate evaluation function",
+          "Yes, if the game tree has odd depth",
+          "No, it always computes the exact same Minimax value at the root"
+        ],
+        "optionRationales": [
+          "Suboptimal move ordering only reduces the amount of pruning; it never changes the returned Minimax value.",
+          "Alpha-Beta pruning is an exact optimization of Minimax and does not depend on approximation.",
+          "Parity of tree depth does not affect the exactness of Alpha-Beta pruning.",
+          "Alpha-Beta only prunes branches that are mathematically proven not to influence the root's Minimax value."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Alpha-Beta only prunes branches that are mathematically proven not to influence the root's Minimax value."
+      },
+      {
+        "id": "AI_U3_Q44",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Alpha-Beta Pruning Complexity",
+        "difficulty": "Medium",
+        "number": 44,
+        "question": "With perfect move ordering (examining the best moves first), how does Alpha-Beta pruning improve the effective time complexity compared to Minimax's $O(b^m)$?",
+        "options": [
+          "$O(b^{m/2})$, effectively doubling the searchable depth for a fixed time budget",
+          "$O(b^m / 2)$, cutting the runtime strictly in half",
+          "$O(m \\log b)$, making game search polynomial",
+          "$O(b^{3m/4})$, which is the best possible even with perfect ordering"
+        ],
+        "optionRationales": [
+          "Optimal move ordering reduces the effective branching factor from $b$ to $\\sqrt{b}$, yielding $O(b^{m/2})$ time and doubling searchable depth.",
+          "Dividing by 2 is only a constant factor, whereas Alpha-Beta halves the exponent.",
+          "Alpha-Beta remains exponential in depth $m$, not polynomial.",
+          "$O(b^{3m/4})$ is the approximate complexity under random move ordering, not perfect ordering."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Optimal move ordering reduces the effective branching factor from $b$ to $\\sqrt{b}$, yielding $O(b^{m/2})$ time and doubling searchable depth."
+      },
+      {
+        "id": "AI_U3_Q45",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Alpha-Beta Pruning Complexity",
+        "difficulty": "Easy",
+        "number": 45,
+        "question": "What happens to Alpha-Beta pruning's time complexity under worst-case move ordering?",
+        "options": [
+          "It improves to $O(b^{m/2})$",
+          "No pruning occurs, and time complexity remains $O(b^m)$",
+          "The algorithm fails to terminate",
+          "Space complexity increases to $O(b^m)$"
+        ],
+        "optionRationales": [
+          "$O(b^{m/2})$ requires best-case move ordering.",
+          "If the worst moves are always examined first, $\\alpha \\ge \\beta$ is never triggered and Alpha-Beta visits every node just like Minimax.",
+          "Alpha-Beta always terminates on finite game trees regardless of ordering.",
+          "Space complexity remains $O(bm)$ regardless of move ordering."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "If the worst moves are always examined first, $\\alpha \\ge \\beta$ is never triggered and Alpha-Beta visits every node just like Minimax."
+      },
+      {
+        "id": "AI_U3_Q46",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Imperfect Real-Time Decisions",
+        "difficulty": "Medium",
+        "number": 46,
+        "question": "In cutoff-based game-playing programs, what is the 'horizon effect'?",
+        "options": [
+          "The branching factor grows too large to store the entire game tree in RAM",
+          "The evaluation function overestimates the value of terminal states",
+          "An unavoidable damaging event is pushed just beyond the search depth cutoff via delaying tactics, making a losing line look good",
+          "Alpha-Beta pruning cuts off the true optimal move due to shallow depth"
+        ],
+        "optionRationales": [
+          "Memory overflow is a space bottleneck, not the horizon effect.",
+          "Terminal states have exact utility values, not heuristic estimates.",
+          "When an inevitable loss (e.g., losing a queen) is postponed by useless sacrifices until after the depth cutoff, the static evaluator fails to see it.",
+          "Alpha-Beta never prunes the optimal move of the cutoff tree; the horizon effect is caused by the depth limit itself."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "When an inevitable loss (e.g., losing a queen) is postponed by useless sacrifices until after the depth cutoff, the static evaluator fails to see it."
+      },
+      {
+        "id": "AI_U3_Q47",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Partially Observable Games",
+        "difficulty": "Medium",
+        "number": 47,
+        "question": "In partially observable adversarial games (such as Kriegspiel or Poker), what replaces a single concrete world state in the agent's decision-making?",
+        "options": [
+          "A deterministic transition matrix",
+          "A single heuristic scalar value",
+          "A closed list of visited terminal states",
+          "A belief state (or information set) representing the set of physical states consistent with the player's percept history"
+        ],
+        "optionRationales": [
+          "A transition matrix models dynamics, not the agent's incomplete knowledge of the current state.",
+          "A scalar heuristic cannot represent hidden opponent information.",
+          "A closed list tracks explored nodes in graph search, not hidden game states.",
+          "Because hidden information prevents knowing the exact physical state, the player reasons over a belief state (or probability distribution over an information set)."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because hidden information prevents knowing the exact physical state, the player reasons over a belief state (or probability distribution over an information set)."
+      },
+      {
+        "id": "AI_U3_Q48",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Partially Observable Games",
+        "difficulty": "Hard",
+        "number": 48,
+        "question": "Why does 'averaging over clairvoyancy' (solving each possible hidden deal as a perfect-information game and averaging move values) fail in partially observable games?",
+        "options": [
+          "It assumes players will know the hidden state in the future, ignoring the value of information-gathering and deceptive moves",
+          "It requires an exponential number of chance nodes at every ply",
+          "It always selects strictly dominated actions in perfect-information games",
+          "It cannot compute expected values over uniform distributions"
+        ],
+        "optionRationales": [
+          "Because each sampled world is solved assuming full observability (clairvoyancy), the algorithm never values probing for information or bluffing to hide information.",
+          "Sampling deals actually avoids full chance trees; its flaw is conceptual (assuming clairvoyancy), not inability to sample.",
+          "In a perfect-information game, there is only one deal, so averaging over clairvoyancy reduces to exact Minimax.",
+          "Averaging over uniform or non-uniform deal distributions is computationally straightforward."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because each sampled world is solved assuming full observability (clairvoyancy), the algorithm never values probing for information or bluffing to hide information."
+      },
+      {
+        "id": "AI_U3_Q49",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Stochastic Games",
+        "difficulty": "Easy",
+        "number": 49,
+        "question": "In stochastic games (such as Backgammon) solved by Expectiminimax, how is the value of a CHANCE node computed?",
+        "options": [
+          "As the minimum value over all random outcomes $r$",
+          "As the expected value $\\sum_r P(r) \\cdot \\text{Expectiminimax}(\\text{Result}(s, r))$ over all random outcomes $r$",
+          "As the maximum value over all random outcomes $r$",
+          "As the unweighted median of its children's values"
+        ],
+        "optionRationales": [
+          "Taking the minimum treats nature as an adversarial MIN player rather than a stochastic process.",
+          "Expectiminimax computes the probability-weighted average (expected value) across all random outcomes at CHANCE nodes.",
+          "Taking the maximum assumes nature always helps MAX.",
+          "Expectiminimax uses the expected value (mean), not the median."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Expectiminimax computes the probability-weighted average (expected value) across all random outcomes at CHANCE nodes."
+      },
+      {
+        "id": "AI_U3_Q50",
+        "unit": 3,
+        "topicId": 3,
+        "topicName": "Unit 3: Adversarial Search & Game Playing",
+        "subtopic": "Stochastic Games",
+        "difficulty": "Hard",
+        "number": 50,
+        "question": "Unlike deterministic Minimax (which is invariant under any strictly increasing transformation of utility), Expectiminimax requires evaluation functions to be invariant only under which transformations?",
+        "options": [
+          "Any non-decreasing monotonic function",
+          "Any polynomial transformation of even degree",
+          "Positive linear transformations ($U' = aU + b$ with $a > 0$)",
+          "Logarithmic transformations ($U' = \\log U$)"
+        ],
+        "optionRationales": [
+          "Nonlinear monotonic transformations distort weighted averages (expected values) and can change which move is preferred at a CHANCE node.",
+          "Even-degree polynomials are neither monotonic nor linear and destroy expected value ordering.",
+          "Expected value comparisons are preserved if and only if utility is transformed by a positive affine/linear transformation $aU + b$ ($a > 0$).",
+          "Logarithmic transformations are nonlinear (concave) and alter risk preferences in expected value calculations."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Expected value comparisons are preserved if and only if utility is transformed by a positive affine/linear transformation $aU + b$ ($a > 0$)."
+      },
+      {
+        "id": "AI_U4_Q51",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Introduction to CSPs",
+        "difficulty": "Easy",
+        "number": 51,
+        "question": "A Constraint Satisfaction Problem (CSP) is formally defined as a triple $\\langle X, D, C \\rangle$. What do $X$, $D$, and $C$ denote?",
+        "options": [
+          "A set of states $X$, a depth limit $D$, and a path cost function $C$",
+          "A set of actions $X$, a transition distribution $D$, and a cost matrix $C$",
+          "A set of clauses $X$, a disjunction set $D$, and a conjunction set $C$",
+          "A set of variables $X$, a set of domains $D$ for each variable, and a set of constraints $C$ specifying allowable combinations of values"
+        ],
+        "optionRationales": [
+          "States, depth limits, and path costs belong to standard search, not CSP formulation.",
+          "Actions and transition distributions describe MDPs or stochastic environments.",
+          "Clauses, disjunctions, and conjunctions describe propositional logic (SAT/CNF).",
+          "A CSP consists of variables $X = \\{X_1, \\dots, X_n\\}$, domains $D = \\{D_1, \\dots, D_n\\}$, and constraints $C$ restricting simultaneous variable assignments."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "A CSP consists of variables $X = \\{X_1, \\dots, X_n\\}$, domains $D = \\{D_1, \\dots, D_n\\}$, and constraints $C$ restricting simultaneous variable assignments."
+      },
+      {
+        "id": "AI_U4_Q52",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Constraint Networks",
+        "difficulty": "Easy",
+        "number": 52,
+        "question": "In a binary CSP constraint graph (primal graph), what do the vertices and edges represent?",
+        "options": [
+          "Vertices are variables; edges connect pairs of variables that participate in a binary constraint",
+          "Vertices are domain values; edges represent valid assignments",
+          "Vertices are constraints; edges connect constraints that share no variables",
+          "Vertices are search tree states; edges are actions"
+        ],
+        "optionRationales": [
+          "In a binary constraint graph, each node is a variable and each undirected edge indicates a binary constraint between two variables.",
+          "Value-level compatibility is represented by a microstructure graph, not the standard primal constraint graph.",
+          "Vertices as constraints connected when they share a variable is the dual graph, not the primal graph.",
+          "States and actions define a state-space graph, not a CSP constraint graph."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "In a binary constraint graph, each node is a variable and each undirected edge indicates a binary constraint between two variables."
+      },
+      {
+        "id": "AI_U4_Q53",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Binary and Non-Binary Constraints",
+        "difficulty": "Hard",
+        "number": 53,
+        "question": "How can any finite-domain non-binary (higher-order) CSP be converted into an equivalent binary CSP using the 'dual graph' (dual encoding) method?",
+        "options": [
+          "By deleting all constraints of arity greater than 2",
+          "By creating one new variable for each original constraint (whose domain is its satisfying tuples) and adding binary equality constraints between new variables that share an original variable",
+          "By splitting each variable's domain into two halves and adding unary constraints",
+          "By replacing every $k$-ary constraint with $\\binom{k}{2}$ independent pairwise inequality constraints"
+        ],
+        "optionRationales": [
+          "Deleting higher-order constraints changes the problem and introduces invalid solutions.",
+          "Dual encoding turns each original constraint into a dual variable whose domain is its legal tuples, with binary equality constraints enforcing agreement on shared original variables.",
+          "Splitting domains into halves does not eliminate higher-order constraints.",
+          "Projecting a $k$-ary constraint onto pairwise constraints is generally not equivalent (e.g., parity or sum constraints cannot be captured pairwise alone)."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Dual encoding turns each original constraint into a dual variable whose domain is its legal tuples, with binary equality constraints enforcing agreement on shared original variables."
+      },
+      {
+        "id": "AI_U4_Q54",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Binary and Non-Binary Constraints",
+        "difficulty": "Hard",
+        "number": 54,
+        "question": "How does the 'hidden variable encoding' convert a non-binary CSP into a binary CSP?",
+        "options": [
+          "It removes all original variables and keeps only one global variable",
+          "It converts all constraints into linear inequalities over real numbers",
+          "It retains all original variables, adds one auxiliary ('hidden') variable per non-binary constraint whose domain is that constraint's legal tuples, and links each hidden variable via binary constraints to its participating original variables",
+          "It applies Gaussian elimination to remove non-binary constraints"
+        ],
+        "optionRationales": [
+          "Removing all original variables describes dual encoding (with one variable per constraint), not hidden variable encoding.",
+          "Linear inequalities are used in linear programming, not finite-domain hidden variable encoding.",
+          "Hidden variable encoding creates a bipartite binary constraint graph between the original variables and the newly introduced hidden (constraint) variables.",
+          "Gaussian elimination applies to linear algebraic systems, not general discrete CSPs."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Hidden variable encoding creates a bipartite binary constraint graph between the original variables and the newly introduced hidden (constraint) variables."
+      },
+      {
+        "id": "AI_U4_Q55",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Qualitative vs. Quantitative CSPs",
+        "difficulty": "Medium",
+        "number": 55,
+        "question": "Which best distinguishes a Qualitative CSP from a Quantitative CSP?",
+        "options": [
+          "Qualitative CSPs are always solvable in polynomial time, whereas Quantitative CSPs are always NP-complete",
+          "Qualitative CSPs have no variables, whereas Quantitative CSPs have only binary variables",
+          "Qualitative CSPs can only model spatial problems, whereas Quantitative CSPs can only model scheduling problems",
+          "Qualitative CSPs use symbolic relational constraints (such as 'before', 'overlaps', or 'inside'), whereas Quantitative CSPs use numerical constraints (such as metric bounds $x_j - x_i \\le c$ or weighted costs)"
+        ],
+        "optionRationales": [
+          "Many qualitative CSPs (like full Allen's Interval Algebra or RCC-8) are NP-complete, while some quantitative CSPs (like Simple Temporal Problems) are solvable in polynomial time.",
+          "Both qualitative and quantitative CSPs have variables, domains, and constraints.",
+          "Both qualitative and quantitative formalisms exist for temporal as well as spatial reasoning.",
+          "Qualitative CSPs reason over symbolic relations (e.g., Allen's interval relations, RCC-8), whereas quantitative CSPs express numerical bounds, metrics, or weights."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Qualitative CSPs reason over symbolic relations (e.g., Allen's interval relations, RCC-8), whereas quantitative CSPs express numerical bounds, metrics, or weights."
+      },
+      {
+        "id": "AI_U4_Q56",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Temporal Constraints",
+        "difficulty": "Medium",
+        "number": 56,
+        "question": "In Allen's Interval Algebra for qualitative temporal reasoning, how many mutually exclusive basic (atomic) relations can hold between two time intervals?",
+        "options": [
+          "13",
+          "8",
+          "7",
+          "16"
+        ],
+        "optionRationales": [
+          "Allen's Interval Algebra defines 13 jointly exhaustive, pairwise disjoint base relations: equals plus 6 asymmetric relations (before, meets, overlaps, during, starts, finishes) and their 6 inverses.",
+          "8 is the number of basic relations in RCC-8 (spatial reasoning), not Allen's Interval Algebra.",
+          "7 counts only the 6 asymmetric relations plus equals, forgetting their 6 inverses.",
+          "16 is not the count of base relations in Allen's Interval Algebra."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Allen's Interval Algebra defines 13 jointly exhaustive, pairwise disjoint base relations: equals plus 6 asymmetric relations (before, meets, overlaps, during, starts, finishes) and their 6 inverses."
+      },
+      {
+        "id": "AI_U4_Q57",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Temporal Constraints (STP)",
+        "difficulty": "Hard",
+        "number": 57,
+        "question": "In a Simple Temporal Problem (STP) with binary difference constraints $x_j - x_i \\le a_{ij}$, how can global consistency of the temporal network be decided in polynomial time?",
+        "options": [
+          "By checking whether the constraint graph is bipartite",
+          "By checking whether the distance graph contains any negative-weight cycle (e.g., via Floyd-Warshall or Bellman-Ford)",
+          "By running AC-3 on integer domains",
+          "By finding a maximum spanning tree of the distance graph"
+        ],
+        "optionRationales": [
+          "Bipartiteness is unrelated to the satisfiability of metric difference constraints.",
+          "An STP is consistent if and only if its corresponding weighted directed distance graph has no negative-weight cycles, decidable in $O(n^3)$ via Floyd-Warshall (or $O(ne)$ via Bellman-Ford).",
+          "AC-3 does not guarantee global consistency on cyclic graphs and STP domains are continuous real time points.",
+          "A maximum spanning tree does not detect contradictory temporal bounds."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "An STP is consistent if and only if its corresponding weighted directed distance graph has no negative-weight cycles, decidable in $O(n^3)$ via Floyd-Warshall (or $O(ne)$ via Bellman-Ford)."
+      },
+      {
+        "id": "AI_U4_Q58",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Local Consistency (Arc Consistency)",
+        "difficulty": "Easy",
+        "number": 58,
+        "question": "A directed arc $(X_i, X_j)$ in a CSP is 'arc-consistent' if and only if:",
+        "options": [
+          "Every value in $D_i$ is consistent with every value in $D_j$",
+          "At least one value in $D_i$ is consistent with at least one value in $D_j$",
+          "For every value $x \\in D_i$, there exists at least one value $y \\in D_j$ that satisfies the binary constraint between $X_i$ and $X_j$",
+          "The domains $D_i$ and $D_j$ are identical"
+        ],
+        "optionRationales": [
+          "Requiring compatibility with *every* value in $D_j$ is far stronger than arc consistency.",
+          "Requiring only *at least one* value in $D_i$ to have support fails to prune unsupported values from $D_i$.",
+          "Arc consistency of $(X_i, X_j)$ requires every remaining value $x \\in D_i$ to have at least one supporting value $y \\in D_j$.",
+          "Variables in an arc-consistent pair can have completely different domains."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Arc consistency of $(X_i, X_j)$ requires every remaining value $x \\in D_i$ to have at least one supporting value $y \\in D_j$."
+      },
+      {
+        "id": "AI_U4_Q59",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Constraint Propagation (AC-3)",
+        "difficulty": "Medium",
+        "number": 59,
+        "question": "What is the worst-case time complexity of the AC-3 algorithm on a binary CSP with $n$ variables, $e$ binary constraints (arcs), and maximum domain size $d$?",
+        "options": [
+          "$O(nd)$",
+          "$O(e d^2)$",
+          "$O(n^3 d^2)$",
+          "$O(ed^3)$"
+        ],
+        "optionRationales": [
+          "$O(nd)$ is far too low; each arc revision itself takes $O(d^2)$ time.",
+          "$O(ed^2)$ is the optimal complexity of AC-4 / AC-6 / AC-2001, whereas AC-3 can re-queue each of the $O(e)$ arcs up to $d$ times.",
+          "$O(n^3 d^2)$ does not match AC-3's arc-based bound.",
+          "Each of the $2e$ directed arcs can be added to the queue at most $d$ times (once per deleted value), and each revision takes $O(d^2)$ checks, giving $O(ed^3)$."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Each of the $2e$ directed arcs can be added to the queue at most $d$ times (once per deleted value), and each revision takes $O(d^2)$ checks, giving $O(ed^3)$."
+      },
+      {
+        "id": "AI_U4_Q60",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Local vs. Global Consistency",
+        "difficulty": "Medium",
+        "number": 60,
+        "question": "Why does enforcing Arc Consistency (2-consistency) NOT guarantee that a CSP has a global solution?",
+        "options": [
+          "Because local pairwise compatibility can still lead to global contradictions around cycles (for example, 2-coloring a triangle)",
+          "Because AC-3 only checks unary constraints",
+          "Because AC-3 terminates before checking all arcs in the graph",
+          "Because Arc Consistency only applies to infinite domains"
+        ],
+        "optionRationales": [
+          "In a 3-node triangle with 2 colors $\\{R, B\\}$ and $\\neq$ constraints, every arc is locally arc-consistent, yet no valid global 2-coloring exists.",
+          "Checking unary constraints is node consistency (1-consistency), not arc consistency.",
+          "AC-3 checks all arcs until fixpoint (no more values can be deleted).",
+          "AC-3 is specifically designed for finite discrete domains."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "In a 3-node triangle with 2 colors $\\{R, B\\}$ and $\\neq$ constraints, every arc is locally arc-consistent, yet no valid global 2-coloring exists."
+      },
+      {
+        "id": "AI_U4_Q61",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Strong k-Consistency & Global Consistency",
+        "difficulty": "Hard",
+        "number": 61,
+        "question": "A CSP is 'strongly $k$-consistent' if it is $j$-consistent for all $j \\le k$. If a CSP with $n$ variables is strongly $n$-consistent (and has no empty domains), what follows?",
+        "options": [
+          "It still requires exponential backtracking in the worst case",
+          "It can be solved completely without any backtracking in $O(n^2 d)$ time",
+          "It must be a tree-structured constraint graph",
+          "It has a unique solution"
+        ],
+        "optionRationales": [
+          "Strong $n$-consistency guarantees every consistent partial assignment of size $j-1$ can be extended to the $j$-th variable, eliminating backtracking entirely.",
+          "With strong $n$-consistency, we can assign $X_1, X_2, \\dots, X_n$ sequentially without ever hitting a dead end, taking $O(n^2 d)$ time.",
+          "Even dense cyclic graphs can be made strongly $n$-consistent (though computing it may take exponential time).",
+          "A strongly $n$-consistent CSP can have many valid solutions, not necessarily a unique one."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "With strong $n$-consistency, we can assign $X_1, X_2, \\dots, X_n$ sequentially without ever hitting a dead end, taking $O(n^2 d)$ time."
+      },
+      {
+        "id": "AI_U4_Q62",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Backtracking Search Heuristics",
+        "difficulty": "Medium",
+        "number": 62,
+        "question": "In backtracking search for CSPs, why is the Minimum Remaining Values (MRV) heuristic paired with the Least Constraining Value (LCV) heuristic rather than 'Most Constraining Value'?",
+        "options": [
+          "MRV maximizes the branching factor, while LCV minimizes the depth of the search tree",
+          "Both MRV and LCV are designed to fail as late as possible",
+          "MRV chooses the hardest variable to fail early, while LCV chooses the value that leaves maximum flexibility to succeed quickly",
+          "MRV only applies to assigned variables, while LCV only applies to unassigned variables"
+        ],
+        "optionRationales": [
+          "MRV minimizes (not maximizes) the branching factor at the current node, and tree depth is fixed at $n$ variables.",
+          "MRV follows the 'fail-first' principle for variables, whereas LCV follows the 'succeed-first' principle for values.",
+          "Every variable must be assigned eventually (so failing early on the most constrained variable prunes the tree fast), whereas we only need one valid value per variable (so trying the least constraining value first maximizes the chance of finding a solution without backtracking).",
+          "MRV selects the next unassigned variable, and LCV orders the values within that variable's domain."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Every variable must be assigned eventually (so failing early on the most constrained variable prunes the tree fast), whereas we only need one valid value per variable (so trying the least constraining value first maximizes the chance of finding a solution without backtracking)."
+      },
+      {
+        "id": "AI_U4_Q63",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Constraint Propagation in Backtracking",
+        "difficulty": "Medium",
+        "number": 63,
+        "question": "How does Maintaining Arc Consistency (MAC) differ from Forward Checking (FC) during CSP backtracking search?",
+        "options": [
+          "Forward Checking runs AC-3 on the entire graph after every assignment, whereas MAC only checks unary constraints",
+          "MAC never backtracks, whereas Forward Checking does",
+          "Forward Checking detects all dead ends earlier than MAC",
+          "Forward Checking enforces arc consistency only on arcs from unassigned neighbors to the newly assigned variable, whereas MAC runs full AC-3 propagation after each assignment"
+        ],
+        "optionRationales": [
+          "This reverses FC and MAC: MAC runs full AC-3 propagation, whereas FC only does one-step lookahead.",
+          "Both FC and MAC are embedded inside backtracking search and can still backtrack.",
+          "MAC is strictly stronger than FC and detects dead ends earlier by propagating domain reductions recursively across unassigned variables.",
+          "FC only prunes immediate unassigned neighbors of the newly assigned variable, while MAC propagates those domain deletions further via AC-3."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "FC only prunes immediate unassigned neighbors of the newly assigned variable, while MAC propagates those domain deletions further via AC-3."
+      },
+      {
+        "id": "AI_U4_Q64",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Dynamic Programming on Tree-Structured CSPs",
+        "difficulty": "Medium",
+        "number": 64,
+        "question": "What is the time complexity of solving a tree-structured binary CSP with $n$ variables and maximum domain size $d$ using directional arc consistency (dynamic programming on the tree)?",
+        "options": [
+          "$O(n d^2)$",
+          "$O(d^n)$",
+          "$O(n^2 d^3)$",
+          "$O(n \\log d)$"
+        ],
+        "optionRationales": [
+          "Topological sorting followed by a backward pass of directional arc consistency and a forward backtrack-free assignment pass solves any tree CSP in $O(nd^2)$ time.",
+          "$O(d^n)$ is the worst-case brute-force backtracking complexity for general cyclic CSPs, not trees.",
+          "$O(n^2 d^3)$ overestimates the complexity because a tree has only $n-1$ edges and each directed edge is revised once.",
+          "Checking binary compatibility across a domain of size $d$ requires up to $O(d^2)$ work per edge, not $O(\\log d)$."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Topological sorting followed by a backward pass of directional arc consistency and a forward backtrack-free assignment pass solves any tree CSP in $O(nd^2)$ time."
+      },
+      {
+        "id": "AI_U4_Q65",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Variable Elimination (Bucket Elimination)",
+        "difficulty": "Hard",
+        "number": 65,
+        "question": "In Variable Elimination (Bucket Elimination) for CSPs, what graph parameter governs the worst-case time and space complexity $O(n \\cdot d^{w^* + 1})$?",
+        "options": [
+          "The number of binary constraints $e$",
+          "The induced width (treewidth) $w^*$ of the constraint graph along the elimination ordering",
+          "The maximum domain size $d$ alone",
+          "The chromatic number of the constraint graph"
+        ],
+        "optionRationales": [
+          "Sparse graphs with many edges can still have small treewidth, while graphs with fewer edges can have larger induced width depending on structure.",
+          "Eliminating a variable creates a new constraint over all its remaining neighbors; the largest such clique size along the ordering is the induced width $w^*$, giving $O(n \\cdot d^{w^*+1})$.",
+          "The exponent depends on the structural width $w^*$, not on $d$ alone.",
+          "The chromatic number relates to graph coloring, not the arity of intermediate constraints generated during variable elimination."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Eliminating a variable creates a new constraint over all its remaining neighbors; the largest such clique size along the ordering is the induced width $w^*$, giving $O(n \\cdot d^{w^*+1})$."
+      },
+      {
+        "id": "AI_U4_Q66",
+        "unit": 4,
+        "topicId": 4,
+        "topicName": "Unit 4: Constraint Satisfaction Problems (CSPs)",
+        "subtopic": "Spatial Constraints (RCC-8)",
+        "difficulty": "Hard",
+        "number": 66,
+        "question": "In RCC-8 (Region Connection Calculus) for qualitative spatial reasoning, which set of relations describes two regions that share at least one interior point?",
+        "options": [
+          "DC (Disconnected) and EC (Externally Connected)",
+          "Only EQ (Equal)",
+          "PO (Partially Overlapping), EQ (Equal), TPP/NTPP, and TPPi/NTPPi",
+          "EC (Externally Connected), PO (Partially Overlapping), and DC (Disconnected)"
+        ],
+        "optionRationales": [
+          "DC regions share no points at all, and EC regions touch only at their boundaries without sharing interior points.",
+          "Equal regions share interiors, but so do partially overlapping and proper-part regions.",
+          "In RCC-8, the 8 base relations partition into non-overlapping (DC, EC) and interior-sharing/overlapping (PO, EQ, TPP, NTPP, TPPi, NTPPi).",
+          "DC and EC do not share any interior points."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "In RCC-8, the 8 base relations partition into non-overlapping (DC, EC) and interior-sharing/overlapping (PO, EQ, TPP, NTPP, TPPi, NTPPi)."
+      },
+      {
+        "id": "AI_U5_Q67",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Planning Complexity",
+        "difficulty": "Medium",
+        "number": 67,
+        "question": "Under standard classical planning assumptions (STRIPS / propositional PDDL), what is the computational complexity of deciding whether a valid plan exists (PLAN-EXISTENCE)?",
+        "options": [
+          "P (Polynomial time)",
+          "NP-complete",
+          "Undecidable",
+          "PSPACE-complete"
+        ],
+        "optionRationales": [
+          "Classical planning is intractable in general; it is only in P under strong restrictions (like no delete effects).",
+          "Because valid plans can have length exponential in the number of propositions, plan existence is PSPACE-complete rather than merely NP-complete (though bounded-length plan existence is NP-complete).",
+          "Propositional STRIPS has a finite state space ($2^n$ states), so plan existence is decidable.",
+          "Bylander (1994) proved that propositional STRIPS plan existence is PSPACE-complete."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Bylander (1994) proved that propositional STRIPS plan existence is PSPACE-complete."
+      },
+      {
+        "id": "AI_U5_Q68",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Planning Complexity",
+        "difficulty": "Hard",
+        "number": 68,
+        "question": "If a propositional planning problem restricts all actions to have ONLY positive effects (no delete lists), what happens to the complexity of deciding whether a plan exists?",
+        "options": [
+          "It drops to P (Polynomial time)",
+          "It remains PSPACE-complete",
+          "It becomes EXPTIME-complete",
+          "It becomes undecidable"
+        ],
+        "optionRationales": [
+          "Without delete effects (delete-relaxation), facts only accumulate monotonically, so plan existence can be decided in polynomial time (though finding the *shortest* delete-free plan is still NP-hard).",
+          "Removing delete effects eliminates the exponential-length backtracking needed for PSPACE-hardness.",
+          "Delete-free planning is strictly easier than general STRIPS, not harder.",
+          "Propositional planning with or without delete lists is always decidable."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Without delete effects (delete-relaxation), facts only accumulate monotonically, so plan existence can be decided in polynomial time (though finding the *shortest* delete-free plan is still NP-hard)."
+      },
+      {
+        "id": "AI_U5_Q69",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Classical AI Planning Assumptions",
+        "difficulty": "Easy",
+        "number": 69,
+        "question": "Which assumption is NOT part of classical AI planning?",
+        "options": [
+          "Fully observable environment",
+          "Stochastic action outcomes with partial observability",
+          "Deterministic actions",
+          "Finite, static, and discrete state space"
+        ],
+        "optionRationales": [
+          "Classical planning assumes full observability of the world state.",
+          "Stochastic outcomes and partial observability belong to probabilistic planning (MDPs/POMDPs), not classical planning.",
+          "Classical planning assumes every action has a single deterministic effect.",
+          "Classical planning operates in finite, static (no exogenous events), discrete state spaces."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Stochastic outcomes and partial observability belong to probabilistic planning (MDPs/POMDPs), not classical planning."
+      },
+      {
+        "id": "AI_U5_Q70",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Domain-Independent Planning",
+        "difficulty": "Easy",
+        "number": 70,
+        "question": "What does 'domain-independent planning' mean?",
+        "options": [
+          "The planner ignores the domain description file and solves only the problem file",
+          "The planner can only solve Blocks World problems",
+          "A single general planning algorithm solves any problem expressed in a standard declarative language (like PDDL) without domain-specific hand-coded heuristics or control rules",
+          "The planner requires a human programmer to write a custom C++ heuristic for each new domain"
+        ],
+        "optionRationales": [
+          "A planner must read both the domain file (actions/predicates) and the problem file (objects/init/goal).",
+          "Blocks World is just one benchmark domain among many.",
+          "Domain-independent planners automatically derive search guidance (like delete-relaxation or planning-graph heuristics) purely from the declarative domain model.",
+          "Writing custom domain-specific heuristics describes domain-dependent planning."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Domain-independent planners automatically derive search guidance (like delete-relaxation or planning-graph heuristics) purely from the declarative domain model."
+      },
+      {
+        "id": "AI_U5_Q71",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "PDDL Domain & Problem Description",
+        "difficulty": "Easy",
+        "number": 71,
+        "question": "In PDDL (Planning Domain Definition Language), how is a planning task cleanly separated into two files?",
+        "options": [
+          "A Search file (BFS/A* parameters) and a Heuristic file (cost weights)",
+          "A Graph file (vertices/edges) and a State file (explored list)",
+          "A Training file (past plans) and a Testing file (new goals)",
+          "A Domain file (types, predicates, action schemas) and a Problem file (objects, initial state, goal condition)"
+        ],
+        "optionRationales": [
+          "PDDL specifies the declarative planning task, not the internal search algorithm or heuristic weights.",
+          "PDDL represents factored states via predicates and action schemas, not explicit graph files.",
+          "Classical PDDL planning is model-based, not supervised train/test learning.",
+          "Separating the Domain file (reusable physics of the world) from the Problem file (specific instance objects, `:init`, `:goal`) allows one domain to be reused across many problem instances."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Separating the Domain file (reusable physics of the world) from the Problem file (specific instance objects, `:init`, `:goal`) allows one domain to be reused across many problem instances."
+      },
+      {
+        "id": "AI_U5_Q72",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "PDDL Syntax & Semantics",
+        "difficulty": "Easy",
+        "number": 72,
+        "question": "In PDDL syntax, what does the 'closed-world assumption' imply about the `:init` section of a problem file?",
+        "options": [
+          "Any ground atom not explicitly listed in `:init` is assumed to be FALSE",
+          "Any ground atom not explicitly listed in `:init` is assumed to be TRUE",
+          "Every possible negative literal must be explicitly enumerated in `:init`",
+          "No new atoms can ever become true during plan execution"
+        ],
+        "optionRationales": [
+          "Under the closed-world assumption, `:init` only lists the positive ground atoms that are true initially; all unlisted atoms are implicitly false.",
+          "Assuming unlisted atoms are true would contradict standard closed-world semantics.",
+          "Because of the closed-world assumption, negative literals are omitted from `:init`.",
+          "Actions add new true atoms to the state via their `:effect` clauses."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Under the closed-world assumption, `:init` only lists the positive ground atoms that are true initially; all unlisted atoms are implicitly false."
+      },
+      {
+        "id": "AI_U5_Q73",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "PDDL Syntax",
+        "difficulty": "Medium",
+        "number": 73,
+        "question": "Which PDDL `:action` block correctly represents moving a robot `?r` from location `?from` to `?to` in standard STRIPS syntax?",
+        "options": [
+          "`:parameters (?r ?from ?to) :precondition (at ?r ?to) :effect (at ?r ?from)`",
+          "`:parameters (?r ?from ?to) :precondition (and (at ?r ?from) (connected ?from ?to)) :effect (and (at ?r ?to) (not (at ?r ?from)))`",
+          "`:parameters (?r ?from ?to) :precondition (and (at ?r ?from) (connected ?from ?to)) :effect (at ?r ?to)`",
+          "`:parameters (?r ?from ?to) :init (at ?r ?from) :goal (at ?r ?to)`"
+        ],
+        "optionRationales": [
+          "This swaps precondition and effect (it moves from `?to` to `?from` and never deletes the old position).",
+          "The robot must start at `?from` with a connection to `?to`; the effect adds `(at ?r ?to)` and deletes `(at ?r ?from)`.",
+          "Omitting `(not (at ?r ?from))` leaves the robot simultaneously at both `?from` and `?to`!",
+          "`:init` and `:goal` belong in the problem file, not inside an `:action` schema."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "The robot must start at `?from` with a connection to `?to`; the effect adds `(at ?r ?to)` and deletes `(at ?r ?from)`."
+      },
+      {
+        "id": "AI_U5_Q74",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "PDDL (STRIPS vs. ADL)",
+        "difficulty": "Medium",
+        "number": 74,
+        "question": "How does ADL (Action Description Language) extend basic STRIPS in PDDL?",
+        "options": [
+          "By forbidding delete effects in all action schemas",
+          "By restricting all preconditions to a single positive literal",
+          "By supporting negative preconditions, disjunctive preconditions, quantified formulas (`forall`/`exists`), and conditional effects (`when`)",
+          "By replacing symbolic states with continuous probability distributions"
+        ],
+        "optionRationales": [
+          "ADL keeps delete effects and adds much richer expressive constructs.",
+          "Basic STRIPS already allows conjunctions of positive literals; ADL generalizes this much further.",
+          "ADL extends STRIPS with negative/disjunctive preconditions, universal/existential quantification, equality, typing, and conditional effects.",
+          "Continuous probability distributions belong to PPDDL / RDDL, not classical ADL."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "ADL extends STRIPS with negative/disjunctive preconditions, universal/existential quantification, equality, typing, and conditional effects."
+      },
+      {
+        "id": "AI_U5_Q75",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "PDDL Transition Semantics",
+        "difficulty": "Easy",
+        "number": 75,
+        "question": "In PDDL, if an action's `:effect` specifies both an add list $\\text{ADD}(a)$ and a delete list $\\text{DEL}(a)$, how is the resulting state $\\text{Result}(s, a)$ formally computed?",
+        "options": [
+          "$(s \\cup \\text{DEL}(a)) \\setminus \\text{ADD}(a)$",
+          "$s \\cap \\text{ADD}(a)$",
+          "$(s \\cup \\text{ADD}(a)) \\cup \\text{DEL}(a)$",
+          "$(s \\setminus \\text{DEL}(a)) \\cup \\text{ADD}(a)$"
+        ],
+        "optionRationales": [
+          "This swaps the add and delete lists.",
+          "Intersecting with $\\text{ADD}(a)$ would erase all unrelated facts that should persist (violating the frame axiom).",
+          "Taking the union with $\\text{DEL}(a)$ would add deleted facts instead of removing them.",
+          "The standard STRIPS/PDDL state transition removes the deleted literals from $s$ and adds the added literals: $(s \\setminus \\text{DEL}(a)) \\cup \\text{ADD}(a)$."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "The standard STRIPS/PDDL state transition removes the deleted literals from $s$ and adds the added literals: $(s \\setminus \\text{DEL}(a)) \\cup \\text{ADD}(a)$."
+      },
+      {
+        "id": "AI_U5_Q76",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Forward vs. Backward Search",
+        "difficulty": "Medium",
+        "number": 76,
+        "question": "Why does uninformed Forward (Progression) State-Space Search often struggle compared to Backward (Regression) Search in domains with many irrelevant objects?",
+        "options": [
+          "Forward search has a huge branching factor because it considers all applicable actions in the current state, even those unrelated to the goal",
+          "Forward search cannot represent negative effects",
+          "Forward search is incomplete on finite planning domains",
+          "Forward search cannot use heuristic functions"
+        ],
+        "optionRationales": [
+          "For example, if an agent can buy any of 10,000 books, forward search branches on all 10,000 actions at the start, whereas backward search only considers actions relevant to the goal book.",
+          "Forward search handles both add and delete effects directly on complete states.",
+          "With cycle checking (graph search), forward search is complete on finite domains.",
+          "Modern planners (like FF and Fast Downward) actually rely heavily on heuristic-guided forward search."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "For example, if an agent can buy any of 10,000 books, forward search branches on all 10,000 actions at the start, whereas backward search only considers actions relevant to the goal book."
+      },
+      {
+        "id": "AI_U5_Q77",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Backward (Regression) Search",
+        "difficulty": "Hard",
+        "number": 77,
+        "question": "In Backward (Relevant-States / Regression) Search, an action $a$ is 'relevant' and 'consistent' for regressing a subgoal set $g$ if and only if:",
+        "options": [
+          "$g \\subseteq \\text{ADD}(a)$ and $\\text{PRECOND}(a) = \\emptyset$",
+          "$a$ achieves at least one literal in $g$ ($g \\cap \\text{ADD}(a) \\neq \\emptyset$) AND $a$ does not undo any literal in $g$ ($g \\cap \\text{DEL}(a) = \\emptyset$)",
+          "$a$ deletes at least one literal in $g$ and adds no literals in $g$",
+          "$a$'s preconditions are already satisfied in the initial state"
+        ],
+        "optionRationales": [
+          "An action does not need to achieve *all* of $g$ at once, nor have empty preconditions.",
+          "Relevance requires contributing to at least one goal literal ($g \\cap \\text{ADD}(a) \\neq \\emptyset$), and consistency requires not clobbering any other goal literal ($g \\cap \\text{DEL}(a) = \\emptyset$).",
+          "Deleting a goal literal makes the action inconsistent with achieving $g$ as the last step.",
+          "Checking the initial state happens at termination of backward search, not as a relevance condition for intermediate steps."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Relevance requires contributing to at least one goal literal ($g \\cap \\text{ADD}(a) \\neq \\emptyset$), and consistency requires not clobbering any other goal literal ($g \\cap \\text{DEL}(a) = \\emptyset$)."
+      },
+      {
+        "id": "AI_U5_Q78",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Backward (Regression) Search",
+        "difficulty": "Medium",
+        "number": 78,
+        "question": "Given a consistent relevant action $a$ and goal set $g$, what is the regressed subgoal set $g' = \\text{Regress}(g, a)$?",
+        "options": [
+          "$(g \\cup \\text{ADD}(a)) \\setminus \\text{PRECOND}(a)$",
+          "$(g \\setminus \\text{PRECOND}(a)) \\cup \\text{DEL}(a)$",
+          "$(g \\setminus \\text{ADD}(a)) \\cup \\text{PRECOND}(a)$",
+          "$g \\cap \\text{PRECOND}(a)$"
+        ],
+        "optionRationales": [
+          "Literals achieved by $\\text{ADD}(a)$ are satisfied by $a$ and should be removed, while $\\text{PRECOND}(a)$ must be added as new subgoals.",
+          "This subtracts preconditions instead of adding them and mistakenly adds deleted literals.",
+          "Any goal literal achieved by $a$ is removed ($g \\setminus \\text{ADD}(a)$), and all preconditions of $a$ must hold before $a$ executes ($\\cup \\text{PRECOND}(a)$).",
+          "Intersecting would drop remaining unsatisfied goals and unmet preconditions."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Any goal literal achieved by $a$ is removed ($g \\setminus \\text{ADD}(a)$), and all preconditions of $a$ must hold before $a$ executes ($\\cup \\text{PRECOND}(a)$)."
+      },
+      {
+        "id": "AI_U5_Q79",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Planning Graph",
+        "difficulty": "Easy",
+        "number": 79,
+        "question": "In a Planning Graph (used by GraphPlan), what is the purpose of 'persistence' (no-op) actions placed in every action level $A_i$?",
+        "options": [
+          "To delete all literals that were not used in the previous step",
+          "To double the length of the final extracted plan",
+          "To eliminate all mutex links between real actions",
+          "To carry each literal present in state level $S_i$ forward unchanged into state level $S_{i+1}$"
+        ],
+        "optionRationales": [
+          "Persistence actions preserve literals rather than deleting them.",
+          "No-op actions do not count as real executed actions in the final plan.",
+          "Persistence actions can themselves be mutex with real actions that delete the persisted literal (interference).",
+          "Persistence (no-op) actions represent the frame axiom—allowing any true fact in $S_i$ to remain true in $S_{i+1}$ if no interfering action deletes it."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Persistence (no-op) actions represent the frame axiom—allowing any true fact in $S_i$ to remain true in $S_{i+1}$ if no interfering action deletes it."
+      },
+      {
+        "id": "AI_U5_Q80",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Planning Graph (Mutex Relations)",
+        "difficulty": "Medium",
+        "number": 80,
+        "question": "Which of the following is NOT one of the three mutex (mutual exclusion) conditions between two actions $a_1$ and $a_2$ in the same action level $A_i$ of a Planning Graph?",
+        "options": [
+          "Shared precondition: both actions require the same positive literal in $S_i$",
+          "Inconsistent effects: one action negates an effect of the other",
+          "Interference: one action's effect deletes a precondition of the other",
+          "Competing needs: one action has a precondition that is mutex with a precondition of the other in $S_i$"
+        ],
+        "optionRationales": [
+          "Two actions that share the same positive precondition (and do not delete it or interfere) can safely execute in parallel!",
+          "Inconsistent effects is one of the three official action-mutex conditions.",
+          "Interference is one of the three official action-mutex conditions.",
+          "Competing needs is one of the three official action-mutex conditions."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Two actions that share the same positive precondition (and do not delete it or interfere) can safely execute in parallel!"
+      },
+      {
+        "id": "AI_U5_Q81",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "Planning Graph (Literal Mutex)",
+        "difficulty": "Medium",
+        "number": 81,
+        "question": "In a Planning Graph, when are two literals $p$ and $q$ at state level $S_i$ marked as mutex?",
+        "options": [
+          "Whenever $p$ and $q$ appear in the same action's add list",
+          "If $p = \\neg q$, OR if every pair of actions in $A_{i-1}$ that could achieve $p$ and $q$ respectively is mutex (inconsistent support)",
+          "Whenever at least one action achieving $p$ is mutex with at least one action achieving $q$",
+          "Only if $p$ and $q$ were already mutex in $S_0$"
+        ],
+        "optionRationales": [
+          "Two literals added by the same action are achieved together and are definitely not mutex.",
+          "Two literals are mutex if they are negations of each other, or if there is no non-mutex pair of actions in $A_{i-1}$ (or a single action) that can produce both.",
+          "If *some* non-mutex pair of actions can achieve $p$ and $q$, then $p$ and $q$ are NOT mutex.",
+          "New literal mutexes can arise at later levels due to inconsistent support even if neither literal existed in $S_0$."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Two literals are mutex if they are negations of each other, or if there is no non-mutex pair of actions in $A_{i-1}$ (or a single action) that can produce both."
+      },
+      {
+        "id": "AI_U5_Q82",
+        "unit": 5,
+        "topicId": 5,
+        "topicName": "Unit 5: AI Planning, PDDL & GraphPlan",
+        "subtopic": "GraphPlan Termination",
+        "difficulty": "Hard",
+        "number": 82,
+        "question": "In the GraphPlan algorithm, when can we definitively conclude that NO valid plan exists for a propositional planning problem?",
+        "options": [
+          "As soon as the goals do not appear in $S_1$",
+          "As soon as the planning graph levels off ($S_t = S_{t-1}$ and mutexes match), even if all goals are present and non-mutex",
+          "When the graph has leveled off AND either the goals are not all present/non-mutex, OR the nogood table (failed subgoal sets) has also leveled off between consecutive levels",
+          "GraphPlan can never prove unsolvability and runs forever if no plan exists"
+        ],
+        "optionRationales": [
+          "Most plans require more than 1 parallel step, so goals not appearing in $S_1$ is completely normal.",
+          "Even after the graph levels off, a valid plan may still require additional levels beyond leveling-off before a conflict-free extraction succeeds.",
+          "Once the graph levels off, if goals are missing/mutex no plan exists; if goals are present, GraphPlan proves unsolvability when the nogood table size stabilizes ($|N_{t-1}| = |N_t|$) after leveling off.",
+          "GraphPlan is sound, complete, and guaranteed to terminate with failure on unsolvable propositional problems."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Once the graph levels off, if goals are missing/mutex no plan exists; if goals are present, GraphPlan proves unsolvability when the nogood table size stabilizes ($|N_{t-1}| = |N_t|$) after leveling off."
+      },
+      {
+        "id": "AI_U6_Q83",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Uncertainties in AI",
+        "difficulty": "Easy",
+        "number": 83,
+        "question": "In AI, why does purely logical (first-order logic) reasoning fail in real-world diagnostic domains like medicine, necessitating probabilistic reasoning?",
+        "options": [
+          "Because first-order logic cannot represent variables or predicates",
+          "Because probability theory is strictly faster than propositional logic in all cases",
+          "Because logical agents cannot store more than 100 rules",
+          "Due to laziness (too much work to list all exceptions), theoretical ignorance (incomplete domain science), and practical ignorance (unobserved tests)"
+        ],
+        "optionRationales": [
+          "First-order logic explicitly supports variables, predicates, and quantifiers.",
+          "Exact probabilistic inference is #P-hard and not inherently faster than logical inference.",
+          "Knowledge bases can easily store millions of rules; the issue is qualification/uncertainty, not rule count.",
+          "Russell & Norvig identify laziness, theoretical ignorance, and practical ignorance as the three core reasons why qualification fails in real-world domains."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Russell & Norvig identify laziness, theoretical ignorance, and practical ignorance as the three core reasons why qualification fails in real-world domains."
+      },
+      {
+        "id": "AI_U6_Q84",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Conditional Independence",
+        "difficulty": "Easy",
+        "number": 84,
+        "question": "Two random variables $X$ and $Y$ are conditionally independent given $Z$ if and only if:",
+        "options": [
+          "$P(X, Y \\mid Z) = P(X \\mid Z) P(Y \\mid Z)$ for all values with $P(Z) > 0$",
+          "$P(X, Y) = P(X) P(Y)$ regardless of $Z$",
+          "$P(X \\mid Y, Z) = P(Y \\mid X, Z)$",
+          "$P(X \\cup Y \\mid Z) = P(X \\mid Z) + P(Y \\mid Z)$"
+        ],
+        "optionRationales": [
+          "Conditional independence means $X$ and $Y$ factorize once $Z$ is known: $P(X, Y \\mid Z) = P(X \\mid Z)P(Y \\mid Z)$ (equivalently $P(X \\mid Y, Z) = P(X \\mid Z)$).",
+          "Marginal independence $P(X,Y)=P(X)P(Y)$ neither implies nor is implied by conditional independence given $Z$.",
+          "Symmetry of conditionals does not define conditional independence.",
+          "Additive probability of a union defines mutual exclusivity, not independence."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Conditional independence means $X$ and $Y$ factorize once $Z$ is known: $P(X, Y \\mid Z) = P(X \\mid Z)P(Y \\mid Z)$ (equivalently $P(X \\mid Y, Z) = P(X \\mid Z)$)."
+      },
+      {
+        "id": "AI_U6_Q85",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Bayes' Theorem",
+        "difficulty": "Medium",
+        "number": 85,
+        "question": "A medical test for a rare disease (prevalence $P(D) = 0.01$) has sensitivity $P(+ \\mid D) = 0.90$ and false-positive rate $P(+ \\mid \\neg D) = 0.10$. Using Bayes' Theorem, what is the posterior probability $P(D \\mid +)$?",
+        "options": [
+          "$0.90$",
+          "$\\frac{0.009}{0.009 + 0.099} \\approx 0.0833$",
+          "$\\frac{0.009}{0.009 + 0.01} \\approx 0.4737$",
+          "$0.009$"
+        ],
+        "optionRationales": [
+          "0.90 is the sensitivity $P(+ \\mid D)$, ignoring the low prior prevalence (base-rate fallacy).",
+          "$P(D \\mid +) = \\frac{0.90 \\times 0.01}{0.90 \\times 0.01 + 0.10 \\times 0.99} = \\frac{0.009}{0.009 + 0.099} = \\frac{0.009}{0.108} \\approx 0.0833$.",
+          "The false-positive term is $P(+ \\mid \\neg D)P(\\neg D) = 0.10 \\times 0.99 = 0.099$, not $0.01$.",
+          "$0.009$ is the joint probability $P(D, +)$, before dividing by $P(+)$."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "$P(D \\mid +) = \\frac{0.90 \\times 0.01}{0.90 \\times 0.01 + 0.10 \\times 0.99} = \\frac{0.009}{0.009 + 0.099} = \\frac{0.009}{0.108} \\approx 0.0833$."
+      },
+      {
+        "id": "AI_U6_Q86",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Bayes' Theorem & Normalization",
+        "difficulty": "Easy",
+        "number": 86,
+        "question": "In Bayes' rule with normalization constant $\\alpha$, written as $\\mathbf{P}(X \\mid e) = \\alpha \\mathbf{P}(e \\mid X) \\mathbf{P}(X)$, why is $\\alpha$ useful in probabilistic inference?",
+        "options": [
+          "It replaces the need for prior probabilities $\\mathbf{P}(X)$",
+          "It guarantees that all probabilities remain strictly greater than $0.5$",
+          "It avoids computing the marginal evidence probability $P(e)$ directly, since $\\alpha$ can be found by normalizing the unnormalized vector to sum to 1",
+          "It converts a directed Bayesian Network into an undirected Markov Network"
+        ],
+        "optionRationales": [
+          "Prior probabilities $\\mathbf{P}(X)$ are still explicitly required in the product.",
+          "Probabilities in a distribution sum to 1 and can easily be less than 0.5.",
+          "Because $\\alpha = 1/P(e)$ is independent of $X$, we can compute the unnormalized products for every value of $X$ and divide by their sum to obtain the exact posterior.",
+          "Normalization is an arithmetic convenience in Bayes' rule, not a graph conversion."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because $\\alpha = 1/P(e)$ is independent of $X$, we can compute the unnormalized products for every value of $X$ and divide by their sum to obtain the exact posterior."
+      },
+      {
+        "id": "AI_U6_Q87",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Bayesian Networks (Representation)",
+        "difficulty": "Medium",
+        "number": 87,
+        "question": "In a Bayesian Network with $n$ binary random variables where every node has at most $k$ parents, how many independent probability parameters are needed to specify the full joint distribution, compared to a flat joint table?",
+        "options": [
+          "$2^n - 1$ parameters, the same as a flat joint table",
+          "$n \\cdot k$ parameters, compared to $n^2$ for a full joint table",
+          "$2^{n-k}$ parameters, compared to $2^n$ for a full joint table",
+          "At most $n \\cdot 2^k$ parameters, compared to $2^n - 1$ for a full joint table"
+        ],
+        "optionRationales": [
+          "Bayesian Networks exploit conditional independence to achieve an exponential reduction in parameters when $k \\ll n$.",
+          "Each binary node with $k$ binary parents needs $2^k$ entries in its CPT, not $k$.",
+          "The parameter count grows linearly in $n$ and exponentially in $k$ ($n \\cdot 2^k$), not as $2^{n-k}$.",
+          "Each of the $n$ binary nodes has a CPT of size at most $2^k$, yielding at most $n \\cdot 2^k$ parameters versus $2^n - 1$ for an unstructured joint table."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Each of the $n$ binary nodes has a CPT of size at most $2^k$, yielding at most $n \\cdot 2^k$ parameters versus $2^n - 1$ for an unstructured joint table."
+      },
+      {
+        "id": "AI_U6_Q88",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Bayesian Networks (Semantics)",
+        "difficulty": "Easy",
+        "number": 88,
+        "question": "What is the exact 'local Markov property' encoded by a Bayesian Network DAG?",
+        "options": [
+          "Every node is conditionally independent of its non-descendants given its parents",
+          "Every node is conditionally independent of all other nodes given its children",
+          "Every node is marginally independent of its ancestors",
+          "Every node is conditionally independent of its descendants given its parents"
+        ],
+        "optionRationales": [
+          "In a Bayesian Network, $X_i \\perp \\text{NonDescendants}(X_i) \\mid \\text{Parents}(X_i)$, which justifies the chain factorization $P(x_1,\\dots,x_n) = \\prod_i P(x_i \\mid \\text{parents}(X_i))$.",
+          "Conditioning only on children does not block paths through parents or co-parents.",
+          "Nodes are generally dependent on their ancestors unless blocked by intermediate observed parents.",
+          "A node is directly dependent on its children/descendants even when its parents are observed."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "In a Bayesian Network, $X_i \\perp \\text{NonDescendants}(X_i) \\mid \\text{Parents}(X_i)$, which justifies the chain factorization $P(x_1,\\dots,x_n) = \\prod_i P(x_i \\mid \\text{parents}(X_i))$."
+      },
+      {
+        "id": "AI_U6_Q89",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Bayesian Networks (Markov Blanket)",
+        "difficulty": "Medium",
+        "number": 89,
+        "question": "In a Bayesian Network, what constitutes the 'Markov blanket' of a node $X$ (the minimal set of nodes given which $X$ is conditionally independent of all other nodes in the network)?",
+        "options": [
+          "Only its parents and its children",
+          "Its parents, its children, and its children's other parents (co-parents)",
+          "All of its ancestors and descendants",
+          "Its parents and its siblings"
+        ],
+        "optionRationales": [
+          "Observing a child activates the v-structure with the child's other parents (explaining away), so co-parents must also be included.",
+          "The Markov blanket of $X$ in a DAG consists of $\\text{Parents}(X) \\cup \\text{Children}(X) \\cup \\text{Co-parents}(X)$.",
+          "Ancestors and distant descendants are screened off once the local Markov blanket is observed.",
+          "Siblings are already screened off by $X$'s parents unless they share a common child with $X$."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "The Markov blanket of $X$ in a DAG consists of $\\text{Parents}(X) \\cup \\text{Children}(X) \\cup \\text{Co-parents}(X)$."
+      },
+      {
+        "id": "AI_U6_Q90",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Bayesian Networks (d-Separation)",
+        "difficulty": "Medium",
+        "number": 90,
+        "question": "Consider the v-structure (collider) $A \\to C \\leftarrow B$ in a Bayesian Network. When is the path between $A$ and $B$ active (d-connected)?",
+        "options": [
+          "When $C$ and all descendants of $C$ are unobserved",
+          "Always, regardless of whether $C$ is observed",
+          "When $C$ or at least one descendant of $C$ is observed",
+          "Never; $A$ and $B$ are always independent in a collider"
+        ],
+        "optionRationales": [
+          "When $C$ and its descendants are unobserved, a collider blocks the path ($A \\perp B$).",
+          "Observing versus not observing $C$ flips whether the collider path is open or blocked.",
+          "Observing a common effect $C$ (or any of its descendants) creates dependence between its causes $A$ and $B$ via the 'explaining away' effect.",
+          "Conditioning on $C$ opens the path and makes $A$ and $B$ conditionally dependent."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Observing a common effect $C$ (or any of its descendants) creates dependence between its causes $A$ and $B$ via the 'explaining away' effect."
+      },
+      {
+        "id": "AI_U6_Q91",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Bayesian Network Inference Complexity",
+        "difficulty": "Medium",
+        "number": 91,
+        "question": "What is the worst-case computational complexity of exact inference in an arbitrary (multiply connected) Bayesian Network?",
+        "options": [
+          "Polynomial time $O(n^2)$",
+          "$O(n \\cdot 2^k)$ where $k$ is the maximum number of parents",
+          "Logarithmic in the number of nodes",
+          "$\\#\\text{P}$-hard (and NP-hard)"
+        ],
+        "optionRationales": [
+          "Exact inference is polynomial only on polytrees (singly connected networks) or bounded-treewidth graphs, not arbitrary multiply connected networks.",
+          "$O(n \\cdot 2^k)$ is the space required to *store* the CPTs, not the time required for exact inference.",
+          "Inference cannot run in logarithmic time even for simple chains.",
+          "Because 3-SAT and #SAT can be reduced to computing marginal probabilities in a Bayesian Network, exact inference is #P-hard (and NP-hard)."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because 3-SAT and #SAT can be reduced to computing marginal probabilities in a Bayesian Network, exact inference is #P-hard (and NP-hard)."
+      },
+      {
+        "id": "AI_U6_Q92",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Exact Inference (Variable Elimination)",
+        "difficulty": "Medium",
+        "number": 92,
+        "question": "In Variable Elimination for Bayesian Networks, how does it improve upon naive Inference by Enumeration?",
+        "options": [
+          "By pushing summations inward over factors and caching intermediate pointwise products so repeated subexpressions are never recomputed",
+          "By approximating all CPT entries with Monte Carlo samples",
+          "By deleting all edges that form undirected cycles",
+          "By ignoring all hidden variables not directly connected to the query"
+        ],
+        "optionRationales": [
+          "Variable Elimination is dynamic programming over factors: summing out each hidden variable as early as possible avoids the redundant recalculations of enumeration.",
+          "Variable Elimination is an *exact* inference algorithm, not a sampling approximation.",
+          "Deleting edges changes the joint distribution; Variable Elimination preserves exactness.",
+          "Hidden variables that are ancestors of query or evidence variables cannot be ignored (only barren non-ancestor leaves can be pruned)."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Variable Elimination is dynamic programming over factors: summing out each hidden variable as early as possible avoids the redundant recalculations of enumeration."
+      },
+      {
+        "id": "AI_U6_Q93",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Approximate Inference (Likelihood Weighting)",
+        "difficulty": "Medium",
+        "number": 93,
+        "question": "Why does Likelihood Weighting outperform Rejection Sampling in Bayesian Networks when the observed evidence $e$ is rare?",
+        "options": [
+          "Likelihood Weighting computes exact posteriors without using random numbers",
+          "Likelihood Weighting fixes every evidence variable to its observed value and weights each sample by $\\prod_{e_i} P(e_i \\mid \\text{Parents}(e_i))$, so no samples are ever discarded",
+          "Likelihood Weighting samples evidence variables before their parents",
+          "Likelihood Weighting uses Gibbs sampling to guarantee zero variance"
+        ],
+        "optionRationales": [
+          "Likelihood Weighting is an approximate importance-sampling algorithm that still relies on random samples.",
+          "Rejection Sampling discards almost all samples when $P(e)$ is tiny, whereas Likelihood Weighting forces every sample to match $e$ and adjusts for the bias via likelihood weights.",
+          "Sampling still proceeds in topological order (parents before children).",
+          "Gibbs sampling is a separate MCMC method, and neither method has zero variance."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Rejection Sampling discards almost all samples when $P(e)$ is tiny, whereas Likelihood Weighting forces every sample to match $e$ and adjusts for the bias via likelihood weights."
+      },
+      {
+        "id": "AI_U6_Q94",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Markov Random Fields (Markov Networks)",
+        "difficulty": "Medium",
+        "number": 94,
+        "question": "In a Markov Random Field (Markov Network), how is the joint probability distribution $P(x)$ parameterized according to the Hammersley-Clifford Theorem (for strictly positive distributions)?",
+        "options": [
+          "$P(x) = \\prod_{i=1}^n P(x_i \\mid \\text{Parents}(x_i))$",
+          "$P(x) = \\sum_{c \\in \\mathcal{C}} \\phi_c(x_c)$",
+          "$P(x) = \\frac{1}{Z} \\prod_{c \\in \\mathcal{C}} \\phi_c(x_c)$, where $\\phi_c$ are non-negative clique potentials and $Z$ is the partition function",
+          "$P(x) = \\max_{c \\in \\mathcal{C}} \\phi_c(x_c)$"
+        ],
+        "optionRationales": [
+          "The parent-conditional product defines a directed Bayesian Network, not an undirected Markov Network.",
+          "A Gibbs distribution is a normalized *product* of clique potentials, not a sum.",
+          "By Hammersley-Clifford, any positive distribution satisfying the undirected Markov properties factorizes over maximal cliques $\\mathcal{C}$ as $P(x) = \\frac{1}{Z} \\prod_{c \\in \\mathcal{C}} \\phi_c(x_c)$, where $Z = \\sum_x \\prod_c \\phi_c(x_c)$.",
+          "Taking the maximum over cliques does not define a valid normalized probability distribution."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "By Hammersley-Clifford, any positive distribution satisfying the undirected Markov properties factorizes over maximal cliques $\\mathcal{C}$ as $P(x) = \\frac{1}{Z} \\prod_{c \\in \\mathcal{C}} \\phi_c(x_c)$, where $Z = \\sum_x \\prod_c \\phi_c(x_c)$."
+      },
+      {
+        "id": "AI_U6_Q95",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Markov Networks vs. Bayesian Networks",
+        "difficulty": "Medium",
+        "number": 95,
+        "question": "How does the Markov blanket of a node $X$ in an undirected Markov Network compare to that in a directed Bayesian Network?",
+        "options": [
+          "In a Markov Network, the Markov blanket includes all nodes within distance 2 of $X$",
+          "In a Markov Network, the Markov blanket is empty unless the graph is a tree",
+          "In both networks, co-parents must be added separately to the Markov blanket",
+          "In a Markov Network, the Markov blanket is simply the set of immediate neighbors of $X$ (no co-parents needed)"
+        ],
+        "optionRationales": [
+          "Distance-2 nodes are already separated from $X$ by its distance-1 neighbors in an undirected graph.",
+          "Only isolated nodes with no edges have an empty Markov blanket.",
+          "Co-parents arise from directed v-structures (colliders), which do not exist in undirected Markov Networks.",
+          "Because separation in an undirected Markov Network is simple graph separation, conditioning on $X$'s immediate neighbors blocks every path from $X$ to the rest of the graph."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Because separation in an undirected Markov Network is simple graph separation, conditioning on $X$'s immediate neighbors blocks every path from $X$ to the rest of the graph."
+      },
+      {
+        "id": "AI_U6_Q96",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Hidden Markov Models (HMM)",
+        "difficulty": "Easy",
+        "number": 96,
+        "question": "Which two core conditional independence assumptions define a standard first-order Hidden Markov Model (HMM)?",
+        "options": [
+          "The Markov transition assumption $P(X_t \\mid X_{0:t-1}) = P(X_t \\mid X_{t-1})$ and the sensor (emission) assumption $P(E_t \\mid X_{0:t}, E_{1:t-1}) = P(E_t \\mid X_t)$",
+          "All observations $E_1, \\dots, E_t$ are marginally independent of each other",
+          "Each hidden state $X_t$ depends only on the current observation $E_t$ and not on $X_{t-1}$",
+          "The transition matrix changes arbitrarily at every time step $t$ without bound"
+        ],
+        "optionRationales": [
+          "In a first-order stationary HMM, the next hidden state depends only on the immediately preceding state, and the current observation depends only on the current hidden state.",
+          "Observations are *conditionally* independent given the hidden states, NOT marginally independent.",
+          "Hidden states evolve dynamically over time via $P(X_t \\mid X_{t-1})$.",
+          "Standard HMMs assume time-homogeneous (stationary) transition and emission models."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "In a first-order stationary HMM, the next hidden state depends only on the immediately preceding state, and the current observation depends only on the current hidden state."
+      },
+      {
+        "id": "AI_U6_Q97",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Hidden Markov Models (Inference Tasks)",
+        "difficulty": "Medium",
+        "number": 97,
+        "question": "In a Hidden Markov Model, which algorithm computes the single most likely sequence of hidden states $\\arg\\max_{x_{1:t}} P(x_{1:t} \\mid e_{1:t})$ given an observation sequence?",
+        "options": [
+          "The Forward-Backward algorithm",
+          "The Viterbi algorithm",
+          "The AC-3 algorithm",
+          "The Alpha-Beta algorithm"
+        ],
+        "optionRationales": [
+          "The Forward-Backward algorithm computes *smoothing* marginals $P(X_k \\mid e_{1:t})$ for each individual time step, not the globally most likely state path.",
+          "The Viterbi algorithm uses dynamic programming (max-product) to find the single highest-probability state sequence explaining the observations.",
+          "AC-3 is an arc-consistency algorithm for CSPs.",
+          "Alpha-Beta is an adversarial game-tree pruning algorithm."
+        ],
+        "answerIndex": 1,
+        "correctAnswers": [
+          1
+        ],
+        "answer": "b",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "The Viterbi algorithm uses dynamic programming (max-product) to find the single highest-probability state sequence explaining the observations."
+      },
+      {
+        "id": "AI_U6_Q98",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Dynamic Bayesian Networks (DBN)",
+        "difficulty": "Medium",
+        "number": 98,
+        "question": "How does a Dynamic Bayesian Network (DBN) generalize a Hidden Markov Model (HMM)?",
+        "options": [
+          "A DBN removes the Markov assumption and requires infinite history at every step",
+          "A DBN restricts the state space to a single discrete scalar variable",
+          "A DBN represents the hidden state and observations at each time slice as a factored set of multiple random variables connected by intra-slice and inter-slice DAG edges",
+          "A DBN uses undirected clique potentials instead of conditional probability tables"
+        ],
+        "optionRationales": [
+          "Standard two-slice DBNs (2TBNs) still satisfy the first-order Markov property across time slices.",
+          "A single discrete state variable is an HMM; a DBN factors that state into multiple variables to avoid exponentially huge transition matrices.",
+          "An HMM is a special case of a DBN with one state variable and one evidence variable per slice; DBNs factor complex temporal states into structured Bayesian Network slices.",
+          "DBNs are directed temporal graphical models parameterized by CPTs, not undirected Markov Networks."
+        ],
+        "answerIndex": 2,
+        "correctAnswers": [
+          2
+        ],
+        "answer": "c",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "An HMM is a special case of a DBN with one state variable and one evidence variable per slice; DBNs factor complex temporal states into structured Bayesian Network slices."
+      },
+      {
+        "id": "AI_U6_Q99",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Dempster-Shafer Theory",
+        "difficulty": "Medium",
+        "number": 99,
+        "question": "In the Dempster-Shafer framework of evidential reasoning over a frame of discernment $\\Theta$, how are Belief $\\text{Bel}(A)$ and Plausibility $\\text{Pl}(A)$ related to the basic probability assignment (mass function) $m$?",
+        "options": [
+          "$\\text{Bel}(A) = m(A)$ and $\\text{Pl}(A) = 1 - m(A)$",
+          "$\\text{Bel}(A) = \\sum_{B \\cap A \\neq \\emptyset} m(B)$ and $\\text{Pl}(A) = \\sum_{B \\subseteq A} m(B)$",
+          "$\\text{Bel}(A) + \\text{Pl}(A) = 1$ for every subset $A \\subseteq \\Theta$",
+          "$\\text{Bel}(A) = \\sum_{B \\subseteq A} m(B)$ and $\\text{Pl}(A) = \\sum_{B \\cap A \\neq \\emptyset} m(B) = 1 - \\text{Bel}(\\neg A)$, with $\\text{Bel}(A) \\le \\text{Pl}(A)$"
+        ],
+        "optionRationales": [
+          "Belief sums mass over all non-empty subsets $B \\subseteq A$, not just $m(A)$ alone.",
+          "This swaps the definitions of Belief and Plausibility.",
+          "In Dempster-Shafer theory, $\\text{Bel}(A) + \\text{Pl}(\\neg A) = 1$, NOT $\\text{Bel}(A) + \\text{Pl}(A) = 1$; the gap $[\\text{Bel}(A), \\text{Pl}(A)]$ captures epistemic ignorance.",
+          "Belief sums all mass directly supporting $A$ ($B \\subseteq A$), while Plausibility sums all mass not contradicting $A$ ($B \\cap A \\neq \\emptyset$), forming the uncertainty interval $[\\text{Bel}(A), \\text{Pl}(A)]$."
+        ],
+        "answerIndex": 3,
+        "correctAnswers": [
+          3
+        ],
+        "answer": "d",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "Belief sums all mass directly supporting $A$ ($B \\subseteq A$), while Plausibility sums all mass not contradicting $A$ ($B \\cap A \\neq \\emptyset$), forming the uncertainty interval $[\\text{Bel}(A), \\text{Pl}(A)]$."
+      },
+      {
+        "id": "AI_U6_Q100",
+        "unit": 6,
+        "topicId": 6,
+        "topicName": "Unit 6: Probabilistic Reasoning",
+        "subtopic": "Dempster-Shafer Rule of Combination",
+        "difficulty": "Hard",
+        "number": 100,
+        "question": "In Dempster's Rule of Combination for fusing two independent mass functions $m_1$ and $m_2$, what does the normalization denominator $1 - K$ (where $K = \\sum_{B \\cap C = \\emptyset} m_1(B) m_2(C)$) represent, and what happens when $K = 1$?",
+        "options": [
+          "$K$ measures the total conflict between the two evidence sources; when $K = 1$, the sources are in complete contradiction and Dempster's rule is undefined",
+          "$K$ measures total agreement between the sources; when $K = 1$, the combined belief is 1",
+          "$K$ is the mass assigned to the entire frame $\\Theta$; when $K = 1$, the system is completely certain",
+          "$K$ is the Bayes normalization constant $P(e)$; when $K = 1$, no normalization is needed"
+        ],
+        "optionRationales": [
+          "$K$ sums the probability mass of all disjoint (conflicting) focal-element pairs; dividing by $1 - K$ redistributes conflict mass, and if $K = 1$ (total conflict), division by zero makes combination undefined.",
+          "$K$ measures conflict ($B \\cap C = \\emptyset$), not agreement.",
+          "Mass on $\\Theta$ represents ignorance, not conflict $K$.",
+          "When $K = 1$, $1 - K = 0$, causing division by zero rather than eliminating the need for normalization."
+        ],
+        "answerIndex": 0,
+        "correctAnswers": [
+          0
+        ],
+        "answer": "a",
+        "msq": false,
+        "isMultipleSelect": false,
+        "explanation": "$K$ sums the probability mass of all disjoint (conflicting) focal-element pairs; dividing by $1 - K$ redistributes conflict mass, and if $K = 1$ (total conflict), division by zero makes combination undefined."
+      }
+    ]
   }
 };
 

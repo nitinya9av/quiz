@@ -1161,6 +1161,37 @@ body.theme-amoled .question-type-chip.scq {
   line-height: 1.4;
 }
 
+.feedback-distractor-note {
+  display: block;
+  margin-top: 0.45rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed rgba(128, 140, 160, 0.4);
+}
+
+.inline-code,
+.math-fallback {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: rgba(128, 140, 160, 0.14);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+.option-text {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.45;
+}
+
+.katex {
+  font-size: 1.04em;
+}
+
+.question-text .katex,
+.review-question .katex {
+  font-size: 1.02em;
+}
+
 /* Option Buttons */
 .option-list {
   display: grid;
@@ -1830,11 +1861,13 @@ body.theme-dark .option-btn.incorrect {
   color: #ffffff;
 }
 
-body.theme-dark .review-card.mistake {
+body.theme-dark .review-card.mistake,
+body.theme-dark .instant-feedback-box.incorrect {
   background: #381b24;
 }
 
-body.theme-dark .review-card.correct {
+body.theme-dark .review-card.correct,
+body.theme-dark .instant-feedback-box.correct {
   background: #193322;
 }
 
@@ -1924,11 +1957,13 @@ body.theme-amoled .option-btn.incorrect {
   color: #ffffff;
 }
 
-body.theme-amoled .review-card.mistake {
+body.theme-amoled .review-card.mistake,
+body.theme-amoled .instant-feedback-box.incorrect {
   background: #2b1118;
 }
 
-body.theme-amoled .review-card.correct {
+body.theme-amoled .review-card.correct,
+body.theme-amoled .instant-feedback-box.correct {
   background: #112618;
 }
 
