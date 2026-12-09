@@ -374,7 +374,8 @@ function formatPlainSegment(text) {
 function formatRichTextToHtml(rawText) {
   if (rawText === null || rawText === undefined) return "";
   const input = String(rawText);
-  const tokenRegex = /(\$\$[^$\n]+\$\$|\$(?!\s)([^$\n]*?\S|\S)\$|`([^`\n]+)`)/g;
+  // Match inline code first so literal '$' inside backticks (e.g. `$x`) does not collide with math delimiters
+  const tokenRegex = /(`([^`\n]+)`|\$\$[^$\n]+\$\$|\$(?!\s)([^$\n]*?\S|\S)\$)/g;
   let result = "";
   let lastIndex = 0;
   let match;
@@ -386,7 +387,7 @@ function formatRichTextToHtml(rawText) {
 
     const token = match[0];
     if (token.startsWith("`")) {
-      result += `<code class="inline-code">${escapeHtml(match[3])}</code>`;
+      result += `<code class="inline-code">${escapeHtml(token.slice(1, -1))}</code>`;
     } else {
       const isDisplay = token.startsWith("$$");
       const tex = isDisplay ? token.slice(2, -2).trim() : token.slice(1, -1);
